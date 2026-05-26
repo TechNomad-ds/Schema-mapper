@@ -1,0 +1,78 @@
+{
+  "schema_id": "logistics_shipment_v1",
+  "domain": "logistics",
+  "description": "Standard logistics shipment export schema",
+  "version": "1.0",
+  "fields": [
+    {
+      "name": "shipment_id",
+      "type": "string",
+      "required": true,
+      "unique": true,
+      "risk_level": "high",
+      "description": "Unique shipment identifier"
+    },
+    {
+      "name": "sender",
+      "type": "string",
+      "required": false,
+      "risk_level": "medium",
+      "description": "Sender name"
+    },
+    {
+      "name": "receiver",
+      "type": "string",
+      "required": false,
+      "risk_level": "medium",
+      "description": "Receiver name"
+    },
+    {
+      "name": "origin_city",
+      "type": "string",
+      "required": true,
+      "risk_level": "medium",
+      "description": "Origin city name"
+    },
+    {
+      "name": "destination_city",
+      "type": "string",
+      "required": true,
+      "risk_level": "medium",
+      "description": "Destination city name"
+    },
+    {
+      "name": "ship_date",
+      "type": "date",
+      "format": "YYYY-MM-DD",
+      "required": true,
+      "risk_level": "high",
+      "description": "Shipping date in ISO format"
+    },
+    {
+      "name": "delivery_date",
+      "type": "date",
+      "format": "YYYY-MM-DD",
+      "required": false,
+      "risk_level": "medium",
+      "description": "Expected or actual delivery date"
+    },
+    {
+      "name": "weight_kg",
+      "type": "number",
+      "required": false,
+      "risk_level": "medium",
+      "description": "Package weight in kilograms",
+      "constraints": {
+        "minimum": 0
+      }
+    },
+    {
+      "name": "status",
+      "type": "enum",
+      "enum": ["created", "in_transit", "delivered", "returned", "cancelled"],
+      "required": true,
+      "risk_level": "high",
+      "description": "Shipment status"
+    }
+  ]
+}

@@ -1,0 +1,43 @@
+schema_perturbation:
+  field_alias:
+    description: "Replace canonical field names with aliases"
+    probability: 0.8
+    strategy: "random_alias_from_domain_config"
+
+  header_removal:
+    description: "Remove column headers entirely"
+    probability: 0.1
+    apply_to: ["csv", "excel"]
+
+  field_order_shuffle:
+    description: "Randomize column order"
+    probability: 0.6
+
+  field_drop_optional:
+    description: "Drop optional fields"
+    probability: 0.4
+    max_drop_ratio: 0.5
+
+  field_drop_required:
+    description: "Drop required fields (generates reject samples)"
+    probability: 0.05
+    generates_reject: true
+
+  field_merge:
+    description: "Merge two fields into one composite field"
+    probability: 0.15
+    merge_patterns:
+      - pattern: "{name} / {phone}"
+        fields: ["customer_name", "customer_phone"]
+      - pattern: "{city} {district} {street}"
+        fields: ["origin_city", "destination_city"]
+      - pattern: "{payer} -> {payee}"
+        fields: ["payer", "payee"]
+
+  field_split:
+    description: "Split one field into multiple"
+    probability: 0.1
+    split_patterns:
+      - source: "address"
+        targets: ["province", "city", "district"]
+        separator: " "

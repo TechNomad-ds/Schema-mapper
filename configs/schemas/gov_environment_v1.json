@@ -1,0 +1,17 @@
+{
+  "schema_id": "gov_environment_v1",
+  "domain": "gov_stats",
+  "description": "Environmental monitoring data schema",
+  "version": "1.0",
+  "fields": [
+    {"name": "station_id", "type": "string", "required": true, "risk_level": "medium"},
+    {"name": "city", "type": "string", "required": true, "risk_level": "medium"},
+    {"name": "date", "type": "date", "format": "YYYY-MM-DD", "required": true, "risk_level": "high"},
+    {"name": "aqi", "type": "integer", "required": true, "risk_level": "high", "constraints": {"minimum": 0, "maximum": 500}},
+    {"name": "pm25", "type": "number", "required": false, "risk_level": "high", "constraints": {"minimum": 0}},
+    {"name": "pm10", "type": "number", "required": false, "risk_level": "medium", "constraints": {"minimum": 0}},
+    {"name": "temperature", "type": "number", "required": false, "risk_level": "low"},
+    {"name": "humidity", "type": "number", "required": false, "risk_level": "low", "constraints": {"minimum": 0, "maximum": 100}},
+    {"name": "quality_level", "type": "enum", "enum": ["excellent", "good", "moderate", "unhealthy", "hazardous"], "required": true, "risk_level": "high"}
+  ]
+}

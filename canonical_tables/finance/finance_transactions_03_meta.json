@@ -1,0 +1,19 @@
+{
+  "table_id": "finance_transactions_03",
+  "domain": "finance",
+  "num_records": 128,
+  "fields": [
+    "transaction_id",
+    "transaction_date",
+    "payer",
+    "payee",
+    "amount",
+    "currency",
+    "tax_amount",
+    "category",
+    "payment_method"
+  ],
+  "source": "synthetic",
+  "generation_method": "program_synthesis",
+  "language": "zh_cn"
+}

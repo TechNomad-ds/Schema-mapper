@@ -1,0 +1,17 @@
+{
+  "schema_id": "gov_census_v1",
+  "domain": "gov_stats",
+  "description": "Census and demographic data schema",
+  "version": "1.0",
+  "fields": [
+    {"name": "region", "type": "string", "required": true, "risk_level": "medium"},
+    {"name": "year", "type": "integer", "required": true, "risk_level": "medium", "constraints": {"minimum": 1950, "maximum": 2100}},
+    {"name": "population", "type": "integer", "required": true, "risk_level": "high", "constraints": {"minimum": 0}},
+    {"name": "male_population", "type": "integer", "required": false, "risk_level": "medium", "constraints": {"minimum": 0}},
+    {"name": "female_population", "type": "integer", "required": false, "risk_level": "medium", "constraints": {"minimum": 0}},
+    {"name": "urban_ratio", "type": "number", "required": false, "risk_level": "medium", "constraints": {"minimum": 0, "maximum": 100}},
+    {"name": "birth_rate", "type": "number", "required": false, "risk_level": "medium"},
+    {"name": "death_rate", "type": "number", "required": false, "risk_level": "medium"},
+    {"name": "source", "type": "string", "required": false, "risk_level": "low"}
+  ]
+}

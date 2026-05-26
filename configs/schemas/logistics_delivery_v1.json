@@ -1,0 +1,18 @@
+{
+  "schema_id": "logistics_delivery_v1",
+  "domain": "logistics",
+  "description": "Last-mile delivery record schema",
+  "version": "1.0",
+  "fields": [
+    {"name": "delivery_id", "type": "string", "required": true, "unique": true, "risk_level": "high"},
+    {"name": "order_id", "type": "string", "required": true, "risk_level": "high"},
+    {"name": "courier_name", "type": "string", "required": false, "risk_level": "medium"},
+    {"name": "recipient", "type": "string", "required": true, "risk_level": "medium"},
+    {"name": "recipient_phone", "type": "phone", "required": false, "risk_level": "high", "constraints": {"pattern": "^1[3-9]\\d{9}$"}},
+    {"name": "address", "type": "string", "required": true, "risk_level": "medium"},
+    {"name": "scheduled_date", "type": "date", "format": "YYYY-MM-DD", "required": true, "risk_level": "high"},
+    {"name": "actual_date", "type": "date", "format": "YYYY-MM-DD", "required": false, "risk_level": "medium"},
+    {"name": "status", "type": "enum", "enum": ["pending", "out_for_delivery", "delivered", "failed", "rescheduled"], "required": true, "risk_level": "high"},
+    {"name": "failure_reason", "type": "string", "required": false, "risk_level": "low"}
+  ]
+}

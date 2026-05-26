@@ -1,0 +1,17 @@
+{
+  "schema_id": "logistics_warehouse_v1",
+  "domain": "logistics",
+  "description": "Warehouse inventory export schema",
+  "version": "1.0",
+  "fields": [
+    {"name": "sku_id", "type": "string", "required": true, "unique": true, "risk_level": "high"},
+    {"name": "product_name", "type": "string", "required": true, "risk_level": "medium"},
+    {"name": "warehouse", "type": "string", "required": true, "risk_level": "medium"},
+    {"name": "location_code", "type": "string", "required": false, "risk_level": "low"},
+    {"name": "quantity", "type": "integer", "required": true, "risk_level": "high", "constraints": {"minimum": 0}},
+    {"name": "unit_price", "type": "number", "required": false, "risk_level": "high", "constraints": {"minimum": 0}},
+    {"name": "last_inbound_date", "type": "date", "format": "YYYY-MM-DD", "required": false, "risk_level": "medium"},
+    {"name": "expiry_date", "type": "date", "format": "YYYY-MM-DD", "required": false, "risk_level": "high"},
+    {"name": "status", "type": "enum", "enum": ["available", "reserved", "damaged", "expired", "in_transit"], "required": true, "risk_level": "medium"}
+  ]
+}

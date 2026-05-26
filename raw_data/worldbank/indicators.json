@@ -1,0 +1,3782 @@
+[
+  {
+    "country": "Australia",
+    "code": "AUS",
+    "indicator": "GDP",
+    "year": 2023,
+    "value": 1734451264655.6
+  },
+  {
+    "country": "Australia",
+    "code": "AUS",
+    "indicator": "GDP",
+    "year": 2022,
+    "value": 1695627535475.8
+  },
+  {
+    "country": "Australia",
+    "code": "AUS",
+    "indicator": "GDP",
+    "year": 2021,
+    "value": 1560617493202.69
+  },
+  {
+    "country": "Australia",
+    "code": "AUS",
+    "indicator": "GDP",
+    "year": 2020,
+    "value": 1333336461648.09
+  },
+  {
+    "country": "Australia",
+    "code": "AUS",
+    "indicator": "GDP",
+    "year": 2019,
+    "value": 1398349602956.35
+  },
+  {
+    "country": "Australia",
+    "code": "AUS",
+    "indicator": "GDP",
+    "year": 2018,
+    "value": 1433144978761.67
+  },
+  {
+    "country": "Australia",
+    "code": "AUS",
+    "indicator": "GDP",
+    "year": 2017,
+    "value": 1330890554614.09
+  },
+  {
+    "country": "Australia",
+    "code": "AUS",
+    "indicator": "GDP",
+    "year": 2016,
+    "value": 1211588128417.61
+  },
+  {
+    "country": "Australia",
+    "code": "AUS",
+    "indicator": "GDP",
+    "year": 2015,
+    "value": 1356805839935.9
+  },
+  {
+    "country": "Brazil",
+    "code": "BRA",
+    "indicator": "GDP",
+    "year": 2023,
+    "value": 2191131869706.02
+  },
+  {
+    "country": "Brazil",
+    "code": "BRA",
+    "indicator": "GDP",
+    "year": 2022,
+    "value": 1951923832083.87
+  },
+  {
+    "country": "Brazil",
+    "code": "BRA",
+    "indicator": "GDP",
+    "year": 2021,
+    "value": 1670647464062.96
+  },
+  {
+    "country": "Brazil",
+    "code": "BRA",
+    "indicator": "GDP",
+    "year": 2020,
+    "value": 1476107292151.95
+  },
+  {
+    "country": "Brazil",
+    "code": "BRA",
+    "indicator": "GDP",
+    "year": 2019,
+    "value": 1873288158838.63
+  },
+  {
+    "country": "Brazil",
+    "code": "BRA",
+    "indicator": "GDP",
+    "year": 2018,
+    "value": 1916933708352.71
+  },
+  {
+    "country": "Brazil",
+    "code": "BRA",
+    "indicator": "GDP",
+    "year": 2017,
+    "value": 2063514688805.78
+  },
+  {
+    "country": "Brazil",
+    "code": "BRA",
+    "indicator": "GDP",
+    "year": 2016,
+    "value": 1795693265999.04
+  },
+  {
+    "country": "Brazil",
+    "code": "BRA",
+    "indicator": "GDP",
+    "year": 2015,
+    "value": 1802211999456.42
+  },
+  {
+    "country": "China",
+    "code": "CHN",
+    "indicator": "GDP",
+    "year": 2023,
+    "value": 18270356654533.2
+  },
+  {
+    "country": "China",
+    "code": "CHN",
+    "indicator": "GDP",
+    "year": 2022,
+    "value": 18316765021690.2
+  },
+  {
+    "country": "China",
+    "code": "CHN",
+    "indicator": "GDP",
+    "year": 2021,
+    "value": 18201698719564
+  },
+  {
+    "country": "China",
+    "code": "CHN",
+    "indicator": "GDP",
+    "year": 2020,
+    "value": 14996414166715.1
+  },
+  {
+    "country": "China",
+    "code": "CHN",
+    "indicator": "GDP",
+    "year": 2019,
+    "value": 14560167101283.4
+  },
+  {
+    "country": "China",
+    "code": "CHN",
+    "indicator": "GDP",
+    "year": 2018,
+    "value": 14147765772963.8
+  },
+  {
+    "country": "China",
+    "code": "CHN",
+    "indicator": "GDP",
+    "year": 2017,
+    "value": 12537559062282.9
+  },
+  {
+    "country": "China",
+    "code": "CHN",
+    "indicator": "GDP",
+    "year": 2016,
+    "value": 11456024084962
+  },
+  {
+    "country": "China",
+    "code": "CHN",
+    "indicator": "GDP",
+    "year": 2015,
+    "value": 11280814787468.9
+  },
+  {
+    "country": "Germany",
+    "code": "DEU",
+    "indicator": "GDP",
+    "year": 2023,
+    "value": 4562207532490.28
+  },
+  {
+    "country": "Germany",
+    "code": "DEU",
+    "indicator": "GDP",
+    "year": 2022,
+    "value": 4201021706478.62
+  },
+  {
+    "country": "Germany",
+    "code": "DEU",
+    "indicator": "GDP",
+    "year": 2021,
+    "value": 4355251953410.78
+  },
+  {
+    "country": "Germany",
+    "code": "DEU",
+    "indicator": "GDP",
+    "year": 2020,
+    "value": 3941398957073.94
+  },
+  {
+    "country": "Germany",
+    "code": "DEU",
+    "indicator": "GDP",
+    "year": 2019,
+    "value": 3959894794039.21
+  },
+  {
+    "country": "Germany",
+    "code": "DEU",
+    "indicator": "GDP",
+    "year": 2018,
+    "value": 4055433215301.96
+  },
+  {
+    "country": "Germany",
+    "code": "DEU",
+    "indicator": "GDP",
+    "year": 2017,
+    "value": 3765351626105.89
+  },
+  {
+    "country": "Germany",
+    "code": "DEU",
+    "indicator": "GDP",
+    "year": 2016,
+    "value": 3536787895179
+  },
+  {
+    "country": "Germany",
+    "code": "DEU",
+    "indicator": "GDP",
+    "year": 2015,
+    "value": 3425099578746.09
+  },
+  {
+    "country": "France",
+    "code": "FRA",
+    "indicator": "GDP",
+    "year": 2023,
+    "value": 3056250648138.29
+  },
+  {
+    "country": "France",
+    "code": "FRA",
+    "indicator": "GDP",
+    "year": 2022,
+    "value": 2794788137066.94
+  },
+  {
+    "country": "France",
+    "code": "FRA",
+    "indicator": "GDP",
+    "year": 2021,
+    "value": 2966433692008.09
+  },
+  {
+    "country": "France",
+    "code": "FRA",
+    "indicator": "GDP",
+    "year": 2020,
+    "value": 2647926055110.05
+  },
+  {
+    "country": "France",
+    "code": "FRA",
+    "indicator": "GDP",
+    "year": 2019,
+    "value": 2722793515171.76
+  },
+  {
+    "country": "France",
+    "code": "FRA",
+    "indicator": "GDP",
+    "year": 2018,
+    "value": 2781576320884.39
+  },
+  {
+    "country": "France",
+    "code": "FRA",
+    "indicator": "GDP",
+    "year": 2017,
+    "value": 2588868323334.71
+  },
+  {
+    "country": "France",
+    "code": "FRA",
+    "indicator": "GDP",
+    "year": 2016,
+    "value": 2470407619777.13
+  },
+  {
+    "country": "France",
+    "code": "FRA",
+    "indicator": "GDP",
+    "year": 2015,
+    "value": 2442483452642.5
+  },
+  {
+    "country": "United Kingdom",
+    "code": "GBR",
+    "indicator": "GDP",
+    "year": 2023,
+    "value": 3420796653789.08
+  },
+  {
+    "country": "United Kingdom",
+    "code": "GBR",
+    "indicator": "GDP",
+    "year": 2022,
+    "value": 3181244350465.41
+  },
+  {
+    "country": "United Kingdom",
+    "code": "GBR",
+    "indicator": "GDP",
+    "year": 2021,
+    "value": 3194559188925.93
+  },
+  {
+    "country": "United Kingdom",
+    "code": "GBR",
+    "indicator": "GDP",
+    "year": 2020,
+    "value": 2724001478304.59
+  },
+  {
+    "country": "United Kingdom",
+    "code": "GBR",
+    "indicator": "GDP",
+    "year": 2019,
+    "value": 2875710080015.3
+  },
+  {
+    "country": "United Kingdom",
+    "code": "GBR",
+    "indicator": "GDP",
+    "year": 2018,
+    "value": 2897028009916.05
+  },
+  {
+    "country": "United Kingdom",
+    "code": "GBR",
+    "indicator": "GDP",
+    "year": 2017,
+    "value": 2699118387873.1
+  },
+  {
+    "country": "United Kingdom",
+    "code": "GBR",
+    "indicator": "GDP",
+    "year": 2016,
+    "value": 2706807606538.73
+  },
+  {
+    "country": "United Kingdom",
+    "code": "GBR",
+    "indicator": "GDP",
+    "year": 2015,
+    "value": 2945579890258.46
+  },
+  {
+    "country": "India",
+    "code": "IND",
+    "indicator": "GDP",
+    "year": 2023,
+    "value": 3638489096033.86
+  },
+  {
+    "country": "India",
+    "code": "IND",
+    "indicator": "GDP",
+    "year": 2022,
+    "value": 3346107287730.93
+  },
+  {
+    "country": "India",
+    "code": "IND",
+    "indicator": "GDP",
+    "year": 2021,
+    "value": 3167270623260.47
+  },
+  {
+    "country": "India",
+    "code": "IND",
+    "indicator": "GDP",
+    "year": 2020,
+    "value": 2674851578587.27
+  },
+  {
+    "country": "India",
+    "code": "IND",
+    "indicator": "GDP",
+    "year": 2019,
+    "value": 2835606256558.19
+  },
+  {
+    "country": "India",
+    "code": "IND",
+    "indicator": "GDP",
+    "year": 2018,
+    "value": 2702929641648.74
+  },
+  {
+    "country": "India",
+    "code": "IND",
+    "indicator": "GDP",
+    "year": 2017,
+    "value": 2651474262755.45
+  },
+  {
+    "country": "India",
+    "code": "IND",
+    "indicator": "GDP",
+    "year": 2016,
+    "value": 2294796885663.16
+  },
+  {
+    "country": "India",
+    "code": "IND",
+    "indicator": "GDP",
+    "year": 2015,
+    "value": 2103588360044.94
+  },
+  {
+    "country": "Japan",
+    "code": "JPN",
+    "indicator": "GDP",
+    "year": 2023,
+    "value": 4213167237905.83
+  },
+  {
+    "country": "Japan",
+    "code": "JPN",
+    "indicator": "GDP",
+    "year": 2022,
+    "value": 4262463317796.53
+  },
+  {
+    "country": "Japan",
+    "code": "JPN",
+    "indicator": "GDP",
+    "year": 2021,
+    "value": 5039148168861.22
+  },
+  {
+    "country": "Japan",
+    "code": "JPN",
+    "indicator": "GDP",
+    "year": 2020,
+    "value": 5054068005376.28
+  },
+  {
+    "country": "Japan",
+    "code": "JPN",
+    "indicator": "GDP",
+    "year": 2019,
+    "value": 5117993853016.51
+  },
+  {
+    "country": "Japan",
+    "code": "JPN",
+    "indicator": "GDP",
+    "year": 2018,
+    "value": 5040880939324.86
+  },
+  {
+    "country": "Japan",
+    "code": "JPN",
+    "indicator": "GDP",
+    "year": 2017,
+    "value": 4930837369151.42
+  },
+  {
+    "country": "Japan",
+    "code": "JPN",
+    "indicator": "GDP",
+    "year": 2016,
+    "value": 5003677627544.24
+  },
+  {
+    "country": "Japan",
+    "code": "JPN",
+    "indicator": "GDP",
+    "year": 2015,
+    "value": 4444930651964.18
+  },
+  {
+    "country": "Korea, Rep.",
+    "code": "KOR",
+    "indicator": "GDP",
+    "year": 2023,
+    "value": 1844800934391.54
+  },
+  {
+    "country": "Korea, Rep.",
+    "code": "KOR",
+    "indicator": "GDP",
+    "year": 2022,
+    "value": 1799363116866.52
+  },
+  {
+    "country": "Korea, Rep.",
+    "code": "KOR",
+    "indicator": "GDP",
+    "year": 2021,
+    "value": 1942313560965.9
+  },
+  {
+    "country": "Korea, Rep.",
+    "code": "KOR",
+    "indicator": "GDP",
+    "year": 2020,
+    "value": 1744070276373.34
+  },
+  {
+    "country": "Korea, Rep.",
+    "code": "KOR",
+    "indicator": "GDP",
+    "year": 2019,
+    "value": 1751045752054.63
+  },
+  {
+    "country": "Korea, Rep.",
+    "code": "KOR",
+    "indicator": "GDP",
+    "year": 2018,
+    "value": 1824251454306.83
+  },
+  {
+    "country": "Korea, Rep.",
+    "code": "KOR",
+    "indicator": "GDP",
+    "year": 2017,
+    "value": 1710196756713.17
+  },
+  {
+    "country": "Korea, Rep.",
+    "code": "KOR",
+    "indicator": "GDP",
+    "year": 2016,
+    "value": 1579150518945.44
+  },
+  {
+    "country": "Korea, Rep.",
+    "code": "KOR",
+    "indicator": "GDP",
+    "year": 2015,
+    "value": 1539212301135.55
+  },
+  {
+    "country": "United States",
+    "code": "USA",
+    "indicator": "GDP",
+    "year": 2023,
+    "value": 27292170793214.4
+  },
+  {
+    "country": "United States",
+    "code": "USA",
+    "indicator": "GDP",
+    "year": 2022,
+    "value": 25604848907611
+  },
+  {
+    "country": "United States",
+    "code": "USA",
+    "indicator": "GDP",
+    "year": 2021,
+    "value": 23315080560000
+  },
+  {
+    "country": "United States",
+    "code": "USA",
+    "indicator": "GDP",
+    "year": 2020,
+    "value": 21060473613000
+  },
+  {
+    "country": "United States",
+    "code": "USA",
+    "indicator": "GDP",
+    "year": 2019,
+    "value": 21380976119000
+  },
+  {
+    "country": "United States",
+    "code": "USA",
+    "indicator": "GDP",
+    "year": 2018,
+    "value": 20533057312000
+  },
+  {
+    "country": "United States",
+    "code": "USA",
+    "indicator": "GDP",
+    "year": 2017,
+    "value": 19477336549000
+  },
+  {
+    "country": "United States",
+    "code": "USA",
+    "indicator": "GDP",
+    "year": 2016,
+    "value": 18695110842000
+  },
+  {
+    "country": "United States",
+    "code": "USA",
+    "indicator": "GDP",
+    "year": 2015,
+    "value": 18206020741000
+  },
+  {
+    "country": "Australia",
+    "code": "AUS",
+    "indicator": "Pop",
+    "year": 2023,
+    "value": 26659922
+  },
+  {
+    "country": "Australia",
+    "code": "AUS",
+    "indicator": "Pop",
+    "year": 2022,
+    "value": 26018721
+  },
+  {
+    "country": "Australia",
+    "code": "AUS",
+    "indicator": "Pop",
+    "year": 2021,
+    "value": 25685412
+  },
+  {
+    "country": "Australia",
+    "code": "AUS",
+    "indicator": "Pop",
+    "year": 2020,
+    "value": 25649248
+  },
+  {
+    "country": "Australia",
+    "code": "AUS",
+    "indicator": "Pop",
+    "year": 2019,
+    "value": 25334826
+  },
+  {
+    "country": "Australia",
+    "code": "AUS",
+    "indicator": "Pop",
+    "year": 2018,
+    "value": 24963258
+  },
+  {
+    "country": "Australia",
+    "code": "AUS",
+    "indicator": "Pop",
+    "year": 2017,
+    "value": 24592588
+  },
+  {
+    "country": "Australia",
+    "code": "AUS",
+    "indicator": "Pop",
+    "year": 2016,
+    "value": 24190907
+  },
+  {
+    "country": "Australia",
+    "code": "AUS",
+    "indicator": "Pop",
+    "year": 2015,
+    "value": 23815995
+  },
+  {
+    "country": "Brazil",
+    "code": "BRA",
+    "indicator": "Pop",
+    "year": 2023,
+    "value": 211140729
+  },
+  {
+    "country": "Brazil",
+    "code": "BRA",
+    "indicator": "Pop",
+    "year": 2022,
+    "value": 210306415
+  },
+  {
+    "country": "Brazil",
+    "code": "BRA",
+    "indicator": "Pop",
+    "year": 2021,
+    "value": 209550294
+  },
+  {
+    "country": "Brazil",
+    "code": "BRA",
+    "indicator": "Pop",
+    "year": 2020,
+    "value": 208660842
+  },
+  {
+    "country": "Brazil",
+    "code": "BRA",
+    "indicator": "Pop",
+    "year": 2019,
+    "value": 207455459
+  },
+  {
+    "country": "Brazil",
+    "code": "BRA",
+    "indicator": "Pop",
+    "year": 2018,
+    "value": 206107261
+  },
+  {
+    "country": "Brazil",
+    "code": "BRA",
+    "indicator": "Pop",
+    "year": 2017,
+    "value": 204703445
+  },
+  {
+    "country": "Brazil",
+    "code": "BRA",
+    "indicator": "Pop",
+    "year": 2016,
+    "value": 203218114
+  },
+  {
+    "country": "Brazil",
+    "code": "BRA",
+    "indicator": "Pop",
+    "year": 2015,
+    "value": 201675532
+  },
+  {
+    "country": "China",
+    "code": "CHN",
+    "indicator": "Pop",
+    "year": 2023,
+    "value": 1410710000
+  },
+  {
+    "country": "China",
+    "code": "CHN",
+    "indicator": "Pop",
+    "year": 2022,
+    "value": 1412175000
+  },
+  {
+    "country": "China",
+    "code": "CHN",
+    "indicator": "Pop",
+    "year": 2021,
+    "value": 1412360000
+  },
+  {
+    "country": "China",
+    "code": "CHN",
+    "indicator": "Pop",
+    "year": 2020,
+    "value": 1411100000
+  },
+  {
+    "country": "China",
+    "code": "CHN",
+    "indicator": "Pop",
+    "year": 2019,
+    "value": 1407745000
+  },
+  {
+    "country": "China",
+    "code": "CHN",
+    "indicator": "Pop",
+    "year": 2018,
+    "value": 1402760000
+  },
+  {
+    "country": "China",
+    "code": "CHN",
+    "indicator": "Pop",
+    "year": 2017,
+    "value": 1396215000
+  },
+  {
+    "country": "China",
+    "code": "CHN",
+    "indicator": "Pop",
+    "year": 2016,
+    "value": 1387790000
+  },
+  {
+    "country": "China",
+    "code": "CHN",
+    "indicator": "Pop",
+    "year": 2015,
+    "value": 1379860000
+  },
+  {
+    "country": "Germany",
+    "code": "DEU",
+    "indicator": "Pop",
+    "year": 2023,
+    "value": 83287273
+  },
+  {
+    "country": "Germany",
+    "code": "DEU",
+    "indicator": "Pop",
+    "year": 2022,
+    "value": 83177813
+  },
+  {
+    "country": "Germany",
+    "code": "DEU",
+    "indicator": "Pop",
+    "year": 2021,
+    "value": 83196078
+  },
+  {
+    "country": "Germany",
+    "code": "DEU",
+    "indicator": "Pop",
+    "year": 2020,
+    "value": 83160871
+  },
+  {
+    "country": "Germany",
+    "code": "DEU",
+    "indicator": "Pop",
+    "year": 2019,
+    "value": 83092962
+  },
+  {
+    "country": "Germany",
+    "code": "DEU",
+    "indicator": "Pop",
+    "year": 2018,
+    "value": 82905782
+  },
+  {
+    "country": "Germany",
+    "code": "DEU",
+    "indicator": "Pop",
+    "year": 2017,
+    "value": 82657002
+  },
+  {
+    "country": "Germany",
+    "code": "DEU",
+    "indicator": "Pop",
+    "year": 2016,
+    "value": 82348669
+  },
+  {
+    "country": "Germany",
+    "code": "DEU",
+    "indicator": "Pop",
+    "year": 2015,
+    "value": 81686611
+  },
+  {
+    "country": "France",
+    "code": "FRA",
+    "indicator": "Pop",
+    "year": 2023,
+    "value": 68372286
+  },
+  {
+    "country": "France",
+    "code": "FRA",
+    "indicator": "Pop",
+    "year": 2022,
+    "value": 68184457
+  },
+  {
+    "country": "France",
+    "code": "FRA",
+    "indicator": "Pop",
+    "year": 2021,
+    "value": 67842811
+  },
+  {
+    "country": "France",
+    "code": "FRA",
+    "indicator": "Pop",
+    "year": 2020,
+    "value": 67601110
+  },
+  {
+    "country": "France",
+    "code": "FRA",
+    "indicator": "Pop",
+    "year": 2019,
+    "value": 67382061
+  },
+  {
+    "country": "France",
+    "code": "FRA",
+    "indicator": "Pop",
+    "year": 2018,
+    "value": 67158348
+  },
+  {
+    "country": "France",
+    "code": "FRA",
+    "indicator": "Pop",
+    "year": 2017,
+    "value": 66918020
+  },
+  {
+    "country": "France",
+    "code": "FRA",
+    "indicator": "Pop",
+    "year": 2016,
+    "value": 66724104
+  },
+  {
+    "country": "France",
+    "code": "FRA",
+    "indicator": "Pop",
+    "year": 2015,
+    "value": 66548272
+  },
+  {
+    "country": "United Kingdom",
+    "code": "GBR",
+    "indicator": "Pop",
+    "year": 2023,
+    "value": 68492000
+  },
+  {
+    "country": "United Kingdom",
+    "code": "GBR",
+    "indicator": "Pop",
+    "year": 2022,
+    "value": 67604000
+  },
+  {
+    "country": "United Kingdom",
+    "code": "GBR",
+    "indicator": "Pop",
+    "year": 2021,
+    "value": 66984000
+  },
+  {
+    "country": "United Kingdom",
+    "code": "GBR",
+    "indicator": "Pop",
+    "year": 2020,
+    "value": 66744000
+  },
+  {
+    "country": "United Kingdom",
+    "code": "GBR",
+    "indicator": "Pop",
+    "year": 2019,
+    "value": 66631000
+  },
+  {
+    "country": "United Kingdom",
+    "code": "GBR",
+    "indicator": "Pop",
+    "year": 2018,
+    "value": 66289000
+  },
+  {
+    "country": "United Kingdom",
+    "code": "GBR",
+    "indicator": "Pop",
+    "year": 2017,
+    "value": 65966000
+  },
+  {
+    "country": "United Kingdom",
+    "code": "GBR",
+    "indicator": "Pop",
+    "year": 2016,
+    "value": 65607000
+  },
+  {
+    "country": "United Kingdom",
+    "code": "GBR",
+    "indicator": "Pop",
+    "year": 2015,
+    "value": 65088000
+  },
+  {
+    "country": "India",
+    "code": "IND",
+    "indicator": "Pop",
+    "year": 2023,
+    "value": 1438069596
+  },
+  {
+    "country": "India",
+    "code": "IND",
+    "indicator": "Pop",
+    "year": 2022,
+    "value": 1425423212
+  },
+  {
+    "country": "India",
+    "code": "IND",
+    "indicator": "Pop",
+    "year": 2021,
+    "value": 1414203896
+  },
+  {
+    "country": "India",
+    "code": "IND",
+    "indicator": "Pop",
+    "year": 2020,
+    "value": 1402617695
+  },
+  {
+    "country": "India",
+    "code": "IND",
+    "indicator": "Pop",
+    "year": 2019,
+    "value": 1389030312
+  },
+  {
+    "country": "India",
+    "code": "IND",
+    "indicator": "Pop",
+    "year": 2018,
+    "value": 1374659064
+  },
+  {
+    "country": "India",
+    "code": "IND",
+    "indicator": "Pop",
+    "year": 2017,
+    "value": 1359657400
+  },
+  {
+    "country": "India",
+    "code": "IND",
+    "indicator": "Pop",
+    "year": 2016,
+    "value": 1343944296
+  },
+  {
+    "country": "India",
+    "code": "IND",
+    "indicator": "Pop",
+    "year": 2015,
+    "value": 1328024498
+  },
+  {
+    "country": "Japan",
+    "code": "JPN",
+    "indicator": "Pop",
+    "year": 2023,
+    "value": 124516650
+  },
+  {
+    "country": "Japan",
+    "code": "JPN",
+    "indicator": "Pop",
+    "year": 2022,
+    "value": 125124989
+  },
+  {
+    "country": "Japan",
+    "code": "JPN",
+    "indicator": "Pop",
+    "year": 2021,
+    "value": 125681593
+  },
+  {
+    "country": "Japan",
+    "code": "JPN",
+    "indicator": "Pop",
+    "year": 2020,
+    "value": 126261000
+  },
+  {
+    "country": "Japan",
+    "code": "JPN",
+    "indicator": "Pop",
+    "year": 2019,
+    "value": 126633000
+  },
+  {
+    "country": "Japan",
+    "code": "JPN",
+    "indicator": "Pop",
+    "year": 2018,
+    "value": 126811000
+  },
+  {
+    "country": "Japan",
+    "code": "JPN",
+    "indicator": "Pop",
+    "year": 2017,
+    "value": 126972000
+  },
+  {
+    "country": "Japan",
+    "code": "JPN",
+    "indicator": "Pop",
+    "year": 2016,
+    "value": 127076000
+  },
+  {
+    "country": "Japan",
+    "code": "JPN",
+    "indicator": "Pop",
+    "year": 2015,
+    "value": 127141000
+  },
+  {
+    "country": "Korea, Rep.",
+    "code": "KOR",
+    "indicator": "Pop",
+    "year": 2023,
+    "value": 51712619
+  },
+  {
+    "country": "Korea, Rep.",
+    "code": "KOR",
+    "indicator": "Pop",
+    "year": 2022,
+    "value": 51672569
+  },
+  {
+    "country": "Korea, Rep.",
+    "code": "KOR",
+    "indicator": "Pop",
+    "year": 2021,
+    "value": 51769539
+  },
+  {
+    "country": "Korea, Rep.",
+    "code": "KOR",
+    "indicator": "Pop",
+    "year": 2020,
+    "value": 51836239
+  },
+  {
+    "country": "Korea, Rep.",
+    "code": "KOR",
+    "indicator": "Pop",
+    "year": 2019,
+    "value": 51764822
+  },
+  {
+    "country": "Korea, Rep.",
+    "code": "KOR",
+    "indicator": "Pop",
+    "year": 2018,
+    "value": 51585058
+  },
+  {
+    "country": "Korea, Rep.",
+    "code": "KOR",
+    "indicator": "Pop",
+    "year": 2017,
+    "value": 51361911
+  },
+  {
+    "country": "Korea, Rep.",
+    "code": "KOR",
+    "indicator": "Pop",
+    "year": 2016,
+    "value": 51217803
+  },
+  {
+    "country": "Korea, Rep.",
+    "code": "KOR",
+    "indicator": "Pop",
+    "year": 2015,
+    "value": 51014947
+  },
+  {
+    "country": "United States",
+    "code": "USA",
+    "indicator": "Pop",
+    "year": 2023,
+    "value": 336806231
+  },
+  {
+    "country": "United States",
+    "code": "USA",
+    "indicator": "Pop",
+    "year": 2022,
+    "value": 334017321
+  },
+  {
+    "country": "United States",
+    "code": "USA",
+    "indicator": "Pop",
+    "year": 2021,
+    "value": 332099760
+  },
+  {
+    "country": "United States",
+    "code": "USA",
+    "indicator": "Pop",
+    "year": 2020,
+    "value": 331577720
+  },
+  {
+    "country": "United States",
+    "code": "USA",
+    "indicator": "Pop",
+    "year": 2019,
+    "value": 330226227
+  },
+  {
+    "country": "United States",
+    "code": "USA",
+    "indicator": "Pop",
+    "year": 2018,
+    "value": 328529577
+  },
+  {
+    "country": "United States",
+    "code": "USA",
+    "indicator": "Pop",
+    "year": 2017,
+    "value": 326608609
+  },
+  {
+    "country": "United States",
+    "code": "USA",
+    "indicator": "Pop",
+    "year": 2016,
+    "value": 324353340
+  },
+  {
+    "country": "United States",
+    "code": "USA",
+    "indicator": "Pop",
+    "year": 2015,
+    "value": 321815121
+  },
+  {
+    "country": "Australia",
+    "code": "AUS",
+    "indicator": "Unemp",
+    "year": 2023,
+    "value": 3.668
+  },
+  {
+    "country": "Australia",
+    "code": "AUS",
+    "indicator": "Unemp",
+    "year": 2022,
+    "value": 3.728
+  },
+  {
+    "country": "Australia",
+    "code": "AUS",
+    "indicator": "Unemp",
+    "year": 2021,
+    "value": 5.022
+  },
+  {
+    "country": "Australia",
+    "code": "AUS",
+    "indicator": "Unemp",
+    "year": 2020,
+    "value": 6.394
+  },
+  {
+    "country": "Australia",
+    "code": "AUS",
+    "indicator": "Unemp",
+    "year": 2019,
+    "value": 5.143
+  },
+  {
+    "country": "Australia",
+    "code": "AUS",
+    "indicator": "Unemp",
+    "year": 2018,
+    "value": 5.345
+  },
+  {
+    "country": "Australia",
+    "code": "AUS",
+    "indicator": "Unemp",
+    "year": 2017,
+    "value": 5.592
+  },
+  {
+    "country": "Australia",
+    "code": "AUS",
+    "indicator": "Unemp",
+    "year": 2016,
+    "value": 5.711
+  },
+  {
+    "country": "Australia",
+    "code": "AUS",
+    "indicator": "Unemp",
+    "year": 2015,
+    "value": 6.055
+  },
+  {
+    "country": "Brazil",
+    "code": "BRA",
+    "indicator": "Unemp",
+    "year": 2023,
+    "value": 7.947
+  },
+  {
+    "country": "Brazil",
+    "code": "BRA",
+    "indicator": "Unemp",
+    "year": 2022,
+    "value": 9.231
+  },
+  {
+    "country": "Brazil",
+    "code": "BRA",
+    "indicator": "Unemp",
+    "year": 2021,
+    "value": 13.158
+  },
+  {
+    "country": "Brazil",
+    "code": "BRA",
+    "indicator": "Unemp",
+    "year": 2020,
+    "value": 13.697
+  },
+  {
+    "country": "Brazil",
+    "code": "BRA",
+    "indicator": "Unemp",
+    "year": 2019,
+    "value": 11.936
+  },
+  {
+    "country": "Brazil",
+    "code": "BRA",
+    "indicator": "Unemp",
+    "year": 2018,
+    "value": 12.329
+  },
+  {
+    "country": "Brazil",
+    "code": "BRA",
+    "indicator": "Unemp",
+    "year": 2017,
+    "value": 12.792
+  },
+  {
+    "country": "Brazil",
+    "code": "BRA",
+    "indicator": "Unemp",
+    "year": 2016,
+    "value": 11.58
+  },
+  {
+    "country": "Brazil",
+    "code": "BRA",
+    "indicator": "Unemp",
+    "year": 2015,
+    "value": 8.538
+  },
+  {
+    "country": "China",
+    "code": "CHN",
+    "indicator": "Unemp",
+    "year": 2023,
+    "value": 4.67
+  },
+  {
+    "country": "China",
+    "code": "CHN",
+    "indicator": "Unemp",
+    "year": 2022,
+    "value": 4.98
+  },
+  {
+    "country": "China",
+    "code": "CHN",
+    "indicator": "Unemp",
+    "year": 2021,
+    "value": 4.55
+  },
+  {
+    "country": "China",
+    "code": "CHN",
+    "indicator": "Unemp",
+    "year": 2020,
+    "value": 5
+  },
+  {
+    "country": "China",
+    "code": "CHN",
+    "indicator": "Unemp",
+    "year": 2019,
+    "value": 4.56
+  },
+  {
+    "country": "China",
+    "code": "CHN",
+    "indicator": "Unemp",
+    "year": 2018,
+    "value": 4.31
+  },
+  {
+    "country": "China",
+    "code": "CHN",
+    "indicator": "Unemp",
+    "year": 2017,
+    "value": 4.47
+  },
+  {
+    "country": "China",
+    "code": "CHN",
+    "indicator": "Unemp",
+    "year": 2016,
+    "value": 4.56
+  },
+  {
+    "country": "China",
+    "code": "CHN",
+    "indicator": "Unemp",
+    "year": 2015,
+    "value": 4.65
+  },
+  {
+    "country": "Germany",
+    "code": "DEU",
+    "indicator": "Unemp",
+    "year": 2023,
+    "value": 3.071
+  },
+  {
+    "country": "Germany",
+    "code": "DEU",
+    "indicator": "Unemp",
+    "year": 2022,
+    "value": 3.137
+  },
+  {
+    "country": "Germany",
+    "code": "DEU",
+    "indicator": "Unemp",
+    "year": 2021,
+    "value": 3.594
+  },
+  {
+    "country": "Germany",
+    "code": "DEU",
+    "indicator": "Unemp",
+    "year": 2020,
+    "value": 3.881
+  },
+  {
+    "country": "Germany",
+    "code": "DEU",
+    "indicator": "Unemp",
+    "year": 2019,
+    "value": 3.163
+  },
+  {
+    "country": "Germany",
+    "code": "DEU",
+    "indicator": "Unemp",
+    "year": 2018,
+    "value": 3.384
+  },
+  {
+    "country": "Germany",
+    "code": "DEU",
+    "indicator": "Unemp",
+    "year": 2017,
+    "value": 3.781
+  },
+  {
+    "country": "Germany",
+    "code": "DEU",
+    "indicator": "Unemp",
+    "year": 2016,
+    "value": 4.104
+  },
+  {
+    "country": "Germany",
+    "code": "DEU",
+    "indicator": "Unemp",
+    "year": 2015,
+    "value": 4.612
+  },
+  {
+    "country": "France",
+    "code": "FRA",
+    "indicator": "Unemp",
+    "year": 2023,
+    "value": 7.335
+  },
+  {
+    "country": "France",
+    "code": "FRA",
+    "indicator": "Unemp",
+    "year": 2022,
+    "value": 7.303
+  },
+  {
+    "country": "France",
+    "code": "FRA",
+    "indicator": "Unemp",
+    "year": 2021,
+    "value": 7.871
+  },
+  {
+    "country": "France",
+    "code": "FRA",
+    "indicator": "Unemp",
+    "year": 2020,
+    "value": 8.009
+  },
+  {
+    "country": "France",
+    "code": "FRA",
+    "indicator": "Unemp",
+    "year": 2019,
+    "value": 8.415
+  },
+  {
+    "country": "France",
+    "code": "FRA",
+    "indicator": "Unemp",
+    "year": 2018,
+    "value": 9.018
+  },
+  {
+    "country": "France",
+    "code": "FRA",
+    "indicator": "Unemp",
+    "year": 2017,
+    "value": 9.409
+  },
+  {
+    "country": "France",
+    "code": "FRA",
+    "indicator": "Unemp",
+    "year": 2016,
+    "value": 10.057
+  },
+  {
+    "country": "France",
+    "code": "FRA",
+    "indicator": "Unemp",
+    "year": 2015,
+    "value": 10.354
+  },
+  {
+    "country": "United Kingdom",
+    "code": "GBR",
+    "indicator": "Unemp",
+    "year": 2023,
+    "value": 4.025
+  },
+  {
+    "country": "United Kingdom",
+    "code": "GBR",
+    "indicator": "Unemp",
+    "year": 2022,
+    "value": 3.768
+  },
+  {
+    "country": "United Kingdom",
+    "code": "GBR",
+    "indicator": "Unemp",
+    "year": 2021,
+    "value": 4.864
+  },
+  {
+    "country": "United Kingdom",
+    "code": "GBR",
+    "indicator": "Unemp",
+    "year": 2020,
+    "value": 4.472
+  },
+  {
+    "country": "United Kingdom",
+    "code": "GBR",
+    "indicator": "Unemp",
+    "year": 2019,
+    "value": 3.657
+  },
+  {
+    "country": "United Kingdom",
+    "code": "GBR",
+    "indicator": "Unemp",
+    "year": 2018,
+    "value": 4.145
+  },
+  {
+    "country": "United Kingdom",
+    "code": "GBR",
+    "indicator": "Unemp",
+    "year": 2017,
+    "value": 4.501
+  },
+  {
+    "country": "United Kingdom",
+    "code": "GBR",
+    "indicator": "Unemp",
+    "year": 2016,
+    "value": 4.909
+  },
+  {
+    "country": "United Kingdom",
+    "code": "GBR",
+    "indicator": "Unemp",
+    "year": 2015,
+    "value": 5.552
+  },
+  {
+    "country": "India",
+    "code": "IND",
+    "indicator": "Unemp",
+    "year": 2023,
+    "value": 4.172
+  },
+  {
+    "country": "India",
+    "code": "IND",
+    "indicator": "Unemp",
+    "year": 2022,
+    "value": 4.822
+  },
+  {
+    "country": "India",
+    "code": "IND",
+    "indicator": "Unemp",
+    "year": 2021,
+    "value": 6.38
+  },
+  {
+    "country": "India",
+    "code": "IND",
+    "indicator": "Unemp",
+    "year": 2020,
+    "value": 7.859
+  },
+  {
+    "country": "India",
+    "code": "IND",
+    "indicator": "Unemp",
+    "year": 2019,
+    "value": 6.51
+  },
+  {
+    "country": "India",
+    "code": "IND",
+    "indicator": "Unemp",
+    "year": 2018,
+    "value": 7.652
+  },
+  {
+    "country": "India",
+    "code": "IND",
+    "indicator": "Unemp",
+    "year": 2017,
+    "value": 7.626
+  },
+  {
+    "country": "India",
+    "code": "IND",
+    "indicator": "Unemp",
+    "year": 2016,
+    "value": 7.611
+  },
+  {
+    "country": "India",
+    "code": "IND",
+    "indicator": "Unemp",
+    "year": 2015,
+    "value": 7.629
+  },
+  {
+    "country": "Japan",
+    "code": "JPN",
+    "indicator": "Unemp",
+    "year": 2023,
+    "value": 2.6
+  },
+  {
+    "country": "Japan",
+    "code": "JPN",
+    "indicator": "Unemp",
+    "year": 2022,
+    "value": 2.614
+  },
+  {
+    "country": "Japan",
+    "code": "JPN",
+    "indicator": "Unemp",
+    "year": 2021,
+    "value": 2.808
+  },
+  {
+    "country": "Japan",
+    "code": "JPN",
+    "indicator": "Unemp",
+    "year": 2020,
+    "value": 2.809
+  },
+  {
+    "country": "Japan",
+    "code": "JPN",
+    "indicator": "Unemp",
+    "year": 2019,
+    "value": 2.351
+  },
+  {
+    "country": "Japan",
+    "code": "JPN",
+    "indicator": "Unemp",
+    "year": 2018,
+    "value": 2.467
+  },
+  {
+    "country": "Japan",
+    "code": "JPN",
+    "indicator": "Unemp",
+    "year": 2017,
+    "value": 2.822
+  },
+  {
+    "country": "Japan",
+    "code": "JPN",
+    "indicator": "Unemp",
+    "year": 2016,
+    "value": 3.132
+  },
+  {
+    "country": "Japan",
+    "code": "JPN",
+    "indicator": "Unemp",
+    "year": 2015,
+    "value": 3.385
+  },
+  {
+    "country": "Korea, Rep.",
+    "code": "KOR",
+    "indicator": "Unemp",
+    "year": 2023,
+    "value": 2.675
+  },
+  {
+    "country": "Korea, Rep.",
+    "code": "KOR",
+    "indicator": "Unemp",
+    "year": 2022,
+    "value": 2.857
+  },
+  {
+    "country": "Korea, Rep.",
+    "code": "KOR",
+    "indicator": "Unemp",
+    "year": 2021,
+    "value": 3.639
+  },
+  {
+    "country": "Korea, Rep.",
+    "code": "KOR",
+    "indicator": "Unemp",
+    "year": 2020,
+    "value": 3.931
+  },
+  {
+    "country": "Korea, Rep.",
+    "code": "KOR",
+    "indicator": "Unemp",
+    "year": 2019,
+    "value": 3.746
+  },
+  {
+    "country": "Korea, Rep.",
+    "code": "KOR",
+    "indicator": "Unemp",
+    "year": 2018,
+    "value": 3.824
+  },
+  {
+    "country": "Korea, Rep.",
+    "code": "KOR",
+    "indicator": "Unemp",
+    "year": 2017,
+    "value": 3.653
+  },
+  {
+    "country": "Korea, Rep.",
+    "code": "KOR",
+    "indicator": "Unemp",
+    "year": 2016,
+    "value": 3.65
+  },
+  {
+    "country": "Korea, Rep.",
+    "code": "KOR",
+    "indicator": "Unemp",
+    "year": 2015,
+    "value": 3.546
+  },
+  {
+    "country": "United States",
+    "code": "USA",
+    "indicator": "Unemp",
+    "year": 2023,
+    "value": 3.638
+  },
+  {
+    "country": "United States",
+    "code": "USA",
+    "indicator": "Unemp",
+    "year": 2022,
+    "value": 3.65
+  },
+  {
+    "country": "United States",
+    "code": "USA",
+    "indicator": "Unemp",
+    "year": 2021,
+    "value": 5.349
+  },
+  {
+    "country": "United States",
+    "code": "USA",
+    "indicator": "Unemp",
+    "year": 2020,
+    "value": 8.055
+  },
+  {
+    "country": "United States",
+    "code": "USA",
+    "indicator": "Unemp",
+    "year": 2019,
+    "value": 3.669
+  },
+  {
+    "country": "United States",
+    "code": "USA",
+    "indicator": "Unemp",
+    "year": 2018,
+    "value": 3.896
+  },
+  {
+    "country": "United States",
+    "code": "USA",
+    "indicator": "Unemp",
+    "year": 2017,
+    "value": 4.355
+  },
+  {
+    "country": "United States",
+    "code": "USA",
+    "indicator": "Unemp",
+    "year": 2016,
+    "value": 4.869
+  },
+  {
+    "country": "United States",
+    "code": "USA",
+    "indicator": "Unemp",
+    "year": 2015,
+    "value": 5.28
+  },
+  {
+    "country": "Australia",
+    "code": "AUS",
+    "indicator": "CPI",
+    "year": 2023,
+    "value": 5.59701792296707
+  },
+  {
+    "country": "Australia",
+    "code": "AUS",
+    "indicator": "CPI",
+    "year": 2022,
+    "value": 6.59409658717841
+  },
+  {
+    "country": "Australia",
+    "code": "AUS",
+    "indicator": "CPI",
+    "year": 2021,
+    "value": 2.86391284709318
+  },
+  {
+    "country": "Australia",
+    "code": "AUS",
+    "indicator": "CPI",
+    "year": 2020,
+    "value": 0.846900734607273
+  },
+  {
+    "country": "Australia",
+    "code": "AUS",
+    "indicator": "CPI",
+    "year": 2019,
+    "value": 1.610770929127
+  },
+  {
+    "country": "Australia",
+    "code": "AUS",
+    "indicator": "CPI",
+    "year": 2018,
+    "value": 1.91140002818579
+  },
+  {
+    "country": "Australia",
+    "code": "AUS",
+    "indicator": "CPI",
+    "year": 2017,
+    "value": 1.94864309065653
+  },
+  {
+    "country": "Australia",
+    "code": "AUS",
+    "indicator": "CPI",
+    "year": 2016,
+    "value": 1.27699365720306
+  },
+  {
+    "country": "Australia",
+    "code": "AUS",
+    "indicator": "CPI",
+    "year": 2015,
+    "value": 1.50836803138463
+  },
+  {
+    "country": "Brazil",
+    "code": "BRA",
+    "indicator": "CPI",
+    "year": 2023,
+    "value": 4.59356282283203
+  },
+  {
+    "country": "Brazil",
+    "code": "BRA",
+    "indicator": "CPI",
+    "year": 2022,
+    "value": 9.28010608956872
+  },
+  {
+    "country": "Brazil",
+    "code": "BRA",
+    "indicator": "CPI",
+    "year": 2021,
+    "value": 8.30165975585673
+  },
+  {
+    "country": "Brazil",
+    "code": "BRA",
+    "indicator": "CPI",
+    "year": 2020,
+    "value": 3.21176803803376
+  },
+  {
+    "country": "Brazil",
+    "code": "BRA",
+    "indicator": "CPI",
+    "year": 2019,
+    "value": 3.73297621216893
+  },
+  {
+    "country": "Brazil",
+    "code": "BRA",
+    "indicator": "CPI",
+    "year": 2018,
+    "value": 3.66485028376728
+  },
+  {
+    "country": "Brazil",
+    "code": "BRA",
+    "indicator": "CPI",
+    "year": 2017,
+    "value": 3.44637335032669
+  },
+  {
+    "country": "Brazil",
+    "code": "BRA",
+    "indicator": "CPI",
+    "year": 2016,
+    "value": 8.73914352329393
+  },
+  {
+    "country": "Brazil",
+    "code": "BRA",
+    "indicator": "CPI",
+    "year": 2015,
+    "value": 9.02990102416136
+  },
+  {
+    "country": "China",
+    "code": "CHN",
+    "indicator": "CPI",
+    "year": 2023,
+    "value": 0.23483682889305
+  },
+  {
+    "country": "China",
+    "code": "CHN",
+    "indicator": "CPI",
+    "year": 2022,
+    "value": 1.9735755573905
+  },
+  {
+    "country": "China",
+    "code": "CHN",
+    "indicator": "CPI",
+    "year": 2021,
+    "value": 0.981015135544881
+  },
+  {
+    "country": "China",
+    "code": "CHN",
+    "indicator": "CPI",
+    "year": 2020,
+    "value": 2.41942189457782
+  },
+  {
+    "country": "China",
+    "code": "CHN",
+    "indicator": "CPI",
+    "year": 2019,
+    "value": 2.89923416358226
+  },
+  {
+    "country": "China",
+    "code": "CHN",
+    "indicator": "CPI",
+    "year": 2018,
+    "value": 2.07479039965576
+  },
+  {
+    "country": "China",
+    "code": "CHN",
+    "indicator": "CPI",
+    "year": 2017,
+    "value": 1.59313600071435
+  },
+  {
+    "country": "China",
+    "code": "CHN",
+    "indicator": "CPI",
+    "year": 2016,
+    "value": 2.00000182191943
+  },
+  {
+    "country": "China",
+    "code": "CHN",
+    "indicator": "CPI",
+    "year": 2015,
+    "value": 1.43702380935654
+  },
+  {
+    "country": "Germany",
+    "code": "DEU",
+    "indicator": "CPI",
+    "year": 2023,
+    "value": 5.94643667725823
+  },
+  {
+    "country": "Germany",
+    "code": "DEU",
+    "indicator": "CPI",
+    "year": 2022,
+    "value": 6.87257438551096
+  },
+  {
+    "country": "Germany",
+    "code": "DEU",
+    "indicator": "CPI",
+    "year": 2021,
+    "value": 3.06666666666673
+  },
+  {
+    "country": "Germany",
+    "code": "DEU",
+    "indicator": "CPI",
+    "year": 2020,
+    "value": 0.144877925813981
+  },
+  {
+    "country": "Germany",
+    "code": "DEU",
+    "indicator": "CPI",
+    "year": 2019,
+    "value": 1.44565976888253
+  },
+  {
+    "country": "Germany",
+    "code": "DEU",
+    "indicator": "CPI",
+    "year": 2018,
+    "value": 1.73216879766941
+  },
+  {
+    "country": "Germany",
+    "code": "DEU",
+    "indicator": "CPI",
+    "year": 2017,
+    "value": 1.50949485109628
+  },
+  {
+    "country": "Germany",
+    "code": "DEU",
+    "indicator": "CPI",
+    "year": 2016,
+    "value": 0.491747008445174
+  },
+  {
+    "country": "Germany",
+    "code": "DEU",
+    "indicator": "CPI",
+    "year": 2015,
+    "value": 0.514426137125456
+  },
+  {
+    "country": "France",
+    "code": "FRA",
+    "indicator": "CPI",
+    "year": 2023,
+    "value": 4.8783572650844
+  },
+  {
+    "country": "France",
+    "code": "FRA",
+    "indicator": "CPI",
+    "year": 2022,
+    "value": 5.22236748369725
+  },
+  {
+    "country": "France",
+    "code": "FRA",
+    "indicator": "CPI",
+    "year": 2021,
+    "value": 1.64233141038393
+  },
+  {
+    "country": "France",
+    "code": "FRA",
+    "indicator": "CPI",
+    "year": 2020,
+    "value": 0.476498852725065
+  },
+  {
+    "country": "France",
+    "code": "FRA",
+    "indicator": "CPI",
+    "year": 2019,
+    "value": 1.10825492288293
+  },
+  {
+    "country": "France",
+    "code": "FRA",
+    "indicator": "CPI",
+    "year": 2018,
+    "value": 1.85081508315492
+  },
+  {
+    "country": "France",
+    "code": "FRA",
+    "indicator": "CPI",
+    "year": 2017,
+    "value": 1.03228275064681
+  },
+  {
+    "country": "France",
+    "code": "FRA",
+    "indicator": "CPI",
+    "year": 2016,
+    "value": 0.183334861123764
+  },
+  {
+    "country": "France",
+    "code": "FRA",
+    "indicator": "CPI",
+    "year": 2015,
+    "value": 0.0375143805125181
+  },
+  {
+    "country": "United Kingdom",
+    "code": "GBR",
+    "indicator": "CPI",
+    "year": 2023,
+    "value": 6.79396706793963
+  },
+  {
+    "country": "United Kingdom",
+    "code": "GBR",
+    "indicator": "CPI",
+    "year": 2022,
+    "value": 7.92204883147902
+  },
+  {
+    "country": "United Kingdom",
+    "code": "GBR",
+    "indicator": "CPI",
+    "year": 2021,
+    "value": 2.51837109614213
+  },
+  {
+    "country": "United Kingdom",
+    "code": "GBR",
+    "indicator": "CPI",
+    "year": 2020,
+    "value": 0.989486703772491
+  },
+  {
+    "country": "United Kingdom",
+    "code": "GBR",
+    "indicator": "CPI",
+    "year": 2019,
+    "value": 1.73810460086513
+  },
+  {
+    "country": "United Kingdom",
+    "code": "GBR",
+    "indicator": "CPI",
+    "year": 2018,
+    "value": 2.29283990345938
+  },
+  {
+    "country": "United Kingdom",
+    "code": "GBR",
+    "indicator": "CPI",
+    "year": 2017,
+    "value": 2.55775577557747
+  },
+  {
+    "country": "United Kingdom",
+    "code": "GBR",
+    "indicator": "CPI",
+    "year": 2016,
+    "value": 1.0084173681141
+  },
+  {
+    "country": "United Kingdom",
+    "code": "GBR",
+    "indicator": "CPI",
+    "year": 2015,
+    "value": 0.36804684232536
+  },
+  {
+    "country": "India",
+    "code": "IND",
+    "indicator": "CPI",
+    "year": 2023,
+    "value": 5.64914318907925
+  },
+  {
+    "country": "India",
+    "code": "IND",
+    "indicator": "CPI",
+    "year": 2022,
+    "value": 6.69903414079852
+  },
+  {
+    "country": "India",
+    "code": "IND",
+    "indicator": "CPI",
+    "year": 2021,
+    "value": 5.13140747176369
+  },
+  {
+    "country": "India",
+    "code": "IND",
+    "indicator": "CPI",
+    "year": 2020,
+    "value": 6.62343677628535
+  },
+  {
+    "country": "India",
+    "code": "IND",
+    "indicator": "CPI",
+    "year": 2019,
+    "value": 3.72950573539129
+  },
+  {
+    "country": "India",
+    "code": "IND",
+    "indicator": "CPI",
+    "year": 2018,
+    "value": 3.9388264669163
+  },
+  {
+    "country": "India",
+    "code": "IND",
+    "indicator": "CPI",
+    "year": 2017,
+    "value": 3.32817337461298
+  },
+  {
+    "country": "India",
+    "code": "IND",
+    "indicator": "CPI",
+    "year": 2016,
+    "value": 4.94821634062141
+  },
+  {
+    "country": "India",
+    "code": "IND",
+    "indicator": "CPI",
+    "year": 2015,
+    "value": 4.90697344127256
+  },
+  {
+    "country": "Japan",
+    "code": "JPN",
+    "indicator": "CPI",
+    "year": 2023,
+    "value": 3.26813365933163
+  },
+  {
+    "country": "Japan",
+    "code": "JPN",
+    "indicator": "CPI",
+    "year": 2022,
+    "value": 2.49770278172255
+  },
+  {
+    "country": "Japan",
+    "code": "JPN",
+    "indicator": "CPI",
+    "year": 2021,
+    "value": -0.233352779398264
+  },
+  {
+    "country": "Japan",
+    "code": "JPN",
+    "indicator": "CPI",
+    "year": 2020,
+    "value": -0.024995834027731
+  },
+  {
+    "country": "Japan",
+    "code": "JPN",
+    "indicator": "CPI",
+    "year": 2019,
+    "value": 0.46877615938395
+  },
+  {
+    "country": "Japan",
+    "code": "JPN",
+    "indicator": "CPI",
+    "year": 2018,
+    "value": 0.989094598021848
+  },
+  {
+    "country": "Japan",
+    "code": "JPN",
+    "indicator": "CPI",
+    "year": 2017,
+    "value": 0.484199796126385
+  },
+  {
+    "country": "Japan",
+    "code": "JPN",
+    "indicator": "CPI",
+    "year": 2016,
+    "value": -0.127258844489754
+  },
+  {
+    "country": "Japan",
+    "code": "JPN",
+    "indicator": "CPI",
+    "year": 2015,
+    "value": 0.795279630579839
+  },
+  {
+    "country": "Korea, Rep.",
+    "code": "KOR",
+    "indicator": "CPI",
+    "year": 2023,
+    "value": 3.5974562502901
+  },
+  {
+    "country": "Korea, Rep.",
+    "code": "KOR",
+    "indicator": "CPI",
+    "year": 2022,
+    "value": 5.08951365062842
+  },
+  {
+    "country": "Korea, Rep.",
+    "code": "KOR",
+    "indicator": "CPI",
+    "year": 2021,
+    "value": 2.49833333333339
+  },
+  {
+    "country": "Korea, Rep.",
+    "code": "KOR",
+    "indicator": "CPI",
+    "year": 2020,
+    "value": 0.537288023411737
+  },
+  {
+    "country": "Korea, Rep.",
+    "code": "KOR",
+    "indicator": "CPI",
+    "year": 2019,
+    "value": 0.383000303608136
+  },
+  {
+    "country": "Korea, Rep.",
+    "code": "KOR",
+    "indicator": "CPI",
+    "year": 2018,
+    "value": 1.47583935002645
+  },
+  {
+    "country": "Korea, Rep.",
+    "code": "KOR",
+    "indicator": "CPI",
+    "year": 2017,
+    "value": 1.94433230786366
+  },
+  {
+    "country": "Korea, Rep.",
+    "code": "KOR",
+    "indicator": "CPI",
+    "year": 2016,
+    "value": 0.971685739912168
+  },
+  {
+    "country": "Korea, Rep.",
+    "code": "KOR",
+    "indicator": "CPI",
+    "year": 2015,
+    "value": 0.70633177245575
+  },
+  {
+    "country": "United States",
+    "code": "USA",
+    "indicator": "CPI",
+    "year": 2023,
+    "value": 4.11633838374488
+  },
+  {
+    "country": "United States",
+    "code": "USA",
+    "indicator": "CPI",
+    "year": 2022,
+    "value": 8.00279982052121
+  },
+  {
+    "country": "United States",
+    "code": "USA",
+    "indicator": "CPI",
+    "year": 2021,
+    "value": 4.69785886363742
+  },
+  {
+    "country": "United States",
+    "code": "USA",
+    "indicator": "CPI",
+    "year": 2020,
+    "value": 1.23358439630629
+  },
+  {
+    "country": "United States",
+    "code": "USA",
+    "indicator": "CPI",
+    "year": 2019,
+    "value": 1.81221007526021
+  },
+  {
+    "country": "United States",
+    "code": "USA",
+    "indicator": "CPI",
+    "year": 2018,
+    "value": 2.44258329692817
+  },
+  {
+    "country": "United States",
+    "code": "USA",
+    "indicator": "CPI",
+    "year": 2017,
+    "value": 2.13011000365961
+  },
+  {
+    "country": "United States",
+    "code": "USA",
+    "indicator": "CPI",
+    "year": 2016,
+    "value": 1.26158320570536
+  },
+  {
+    "country": "United States",
+    "code": "USA",
+    "indicator": "CPI",
+    "year": 2015,
+    "value": 0.118627135552451
+  },
+  {
+    "country": "Australia",
+    "code": "AUS",
+    "indicator": "GDPpc",
+    "year": 2023,
+    "value": 65058.3773146674
+  },
+  {
+    "country": "Australia",
+    "code": "AUS",
+    "indicator": "GDPpc",
+    "year": 2022,
+    "value": 65169.5191118657
+  },
+  {
+    "country": "Australia",
+    "code": "AUS",
+    "indicator": "GDPpc",
+    "year": 2021,
+    "value": 60758.9044397144
+  },
+  {
+    "country": "Australia",
+    "code": "AUS",
+    "indicator": "GDPpc",
+    "year": 2020,
+    "value": 51983.4523666382
+  },
+  {
+    "country": "Australia",
+    "code": "AUS",
+    "indicator": "GDPpc",
+    "year": 2019,
+    "value": 55194.7585097428
+  },
+  {
+    "country": "Australia",
+    "code": "AUS",
+    "indicator": "GDPpc",
+    "year": 2018,
+    "value": 57410.1737346009
+  },
+  {
+    "country": "Australia",
+    "code": "AUS",
+    "indicator": "GDPpc",
+    "year": 2017,
+    "value": 54117.547718609
+  },
+  {
+    "country": "Australia",
+    "code": "AUS",
+    "indicator": "GDPpc",
+    "year": 2016,
+    "value": 50084.4440606385
+  },
+  {
+    "country": "Australia",
+    "code": "AUS",
+    "indicator": "GDPpc",
+    "year": 2015,
+    "value": 56970.3613028094
+  },
+  {
+    "country": "Brazil",
+    "code": "BRA",
+    "indicator": "GDPpc",
+    "year": 2023,
+    "value": 10377.5897719195
+  },
+  {
+    "country": "Brazil",
+    "code": "BRA",
+    "indicator": "GDPpc",
+    "year": 2022,
+    "value": 9281.33282136864
+  },
+  {
+    "country": "Brazil",
+    "code": "BRA",
+    "indicator": "GDPpc",
+    "year": 2021,
+    "value": 7972.53696080695
+  },
+  {
+    "country": "Brazil",
+    "code": "BRA",
+    "indicator": "GDPpc",
+    "year": 2020,
+    "value": 7074.19407495707
+  },
+  {
+    "country": "Brazil",
+    "code": "BRA",
+    "indicator": "GDPpc",
+    "year": 2019,
+    "value": 9029.83304401079
+  },
+  {
+    "country": "Brazil",
+    "code": "BRA",
+    "indicator": "GDPpc",
+    "year": 2018,
+    "value": 9300.66072904004
+  },
+  {
+    "country": "Brazil",
+    "code": "BRA",
+    "indicator": "GDPpc",
+    "year": 2017,
+    "value": 10080.5078722821
+  },
+  {
+    "country": "Brazil",
+    "code": "BRA",
+    "indicator": "GDPpc",
+    "year": 2016,
+    "value": 8836.28546025694
+  },
+  {
+    "country": "Brazil",
+    "code": "BRA",
+    "indicator": "GDPpc",
+    "year": 2015,
+    "value": 8936.1955889444
+  },
+  {
+    "country": "China",
+    "code": "CHN",
+    "indicator": "GDPpc",
+    "year": 2023,
+    "value": 12951.1782397043
+  },
+  {
+    "country": "China",
+    "code": "CHN",
+    "indicator": "GDPpc",
+    "year": 2022,
+    "value": 12970.6056414327
+  },
+  {
+    "country": "China",
+    "code": "CHN",
+    "indicator": "GDPpc",
+    "year": 2021,
+    "value": 12887.4357242941
+  },
+  {
+    "country": "China",
+    "code": "CHN",
+    "indicator": "GDPpc",
+    "year": 2020,
+    "value": 10627.4637989619
+  },
+  {
+    "country": "China",
+    "code": "CHN",
+    "indicator": "GDPpc",
+    "year": 2019,
+    "value": 10342.9009524335
+  },
+  {
+    "country": "China",
+    "code": "CHN",
+    "indicator": "GDPpc",
+    "year": 2018,
+    "value": 10085.6638148819
+  },
+  {
+    "country": "China",
+    "code": "CHN",
+    "indicator": "GDPpc",
+    "year": 2017,
+    "value": 8979.67652709856
+  },
+  {
+    "country": "China",
+    "code": "CHN",
+    "indicator": "GDPpc",
+    "year": 2016,
+    "value": 8254.86859320357
+  },
+  {
+    "country": "China",
+    "code": "CHN",
+    "indicator": "GDPpc",
+    "year": 2015,
+    "value": 8175.33285077393
+  },
+  {
+    "country": "Germany",
+    "code": "DEU",
+    "indicator": "GDPpc",
+    "year": 2023,
+    "value": 54776.7668235491
+  },
+  {
+    "country": "Germany",
+    "code": "DEU",
+    "indicator": "GDPpc",
+    "year": 2022,
+    "value": 50506.5179638543
+  },
+  {
+    "country": "Germany",
+    "code": "DEU",
+    "indicator": "GDPpc",
+    "year": 2021,
+    "value": 52349.2459994422
+  },
+  {
+    "country": "Germany",
+    "code": "DEU",
+    "indicator": "GDPpc",
+    "year": 2020,
+    "value": 47394.8734504469
+  },
+  {
+    "country": "Germany",
+    "code": "DEU",
+    "indicator": "GDPpc",
+    "year": 2019,
+    "value": 47656.199739747
+  },
+  {
+    "country": "Germany",
+    "code": "DEU",
+    "indicator": "GDPpc",
+    "year": 2018,
+    "value": 48916.1686612154
+  },
+  {
+    "country": "Germany",
+    "code": "DEU",
+    "indicator": "GDPpc",
+    "year": 2017,
+    "value": 45553.9341495339
+  },
+  {
+    "country": "Germany",
+    "code": "DEU",
+    "indicator": "GDPpc",
+    "year": 2016,
+    "value": 42948.9381932694
+  },
+  {
+    "country": "Germany",
+    "code": "DEU",
+    "indicator": "GDPpc",
+    "year": 2015,
+    "value": 41929.7549110722
+  },
+  {
+    "country": "France",
+    "code": "FRA",
+    "indicator": "GDPpc",
+    "year": 2023,
+    "value": 44700.1384177544
+  },
+  {
+    "country": "France",
+    "code": "FRA",
+    "indicator": "GDPpc",
+    "year": 2022,
+    "value": 40988.6396406579
+  },
+  {
+    "country": "France",
+    "code": "FRA",
+    "indicator": "GDPpc",
+    "year": 2021,
+    "value": 43725.0999521245
+  },
+  {
+    "country": "France",
+    "code": "FRA",
+    "indicator": "GDPpc",
+    "year": 2020,
+    "value": 39169.8606000707
+  },
+  {
+    "country": "France",
+    "code": "FRA",
+    "indicator": "GDPpc",
+    "year": 2019,
+    "value": 40408.2848574751
+  },
+  {
+    "country": "France",
+    "code": "FRA",
+    "indicator": "GDPpc",
+    "year": 2018,
+    "value": 41418.1766484844
+  },
+  {
+    "country": "France",
+    "code": "FRA",
+    "indicator": "GDPpc",
+    "year": 2017,
+    "value": 38687.1626407164
+  },
+  {
+    "country": "France",
+    "code": "FRA",
+    "indicator": "GDPpc",
+    "year": 2016,
+    "value": 37024.2157133669
+  },
+  {
+    "country": "France",
+    "code": "FRA",
+    "indicator": "GDPpc",
+    "year": 2015,
+    "value": 36702.4323733379
+  },
+  {
+    "country": "United Kingdom",
+    "code": "GBR",
+    "indicator": "GDPpc",
+    "year": 2023,
+    "value": 49944.4702124201
+  },
+  {
+    "country": "United Kingdom",
+    "code": "GBR",
+    "indicator": "GDPpc",
+    "year": 2022,
+    "value": 47057.043229179
+  },
+  {
+    "country": "United Kingdom",
+    "code": "GBR",
+    "indicator": "GDPpc",
+    "year": 2021,
+    "value": 47691.3768799404
+  },
+  {
+    "country": "United Kingdom",
+    "code": "GBR",
+    "indicator": "GDPpc",
+    "year": 2020,
+    "value": 40812.6794663879
+  },
+  {
+    "country": "United Kingdom",
+    "code": "GBR",
+    "indicator": "GDPpc",
+    "year": 2019,
+    "value": 43158.7411267323
+  },
+  {
+    "country": "United Kingdom",
+    "code": "GBR",
+    "indicator": "GDPpc",
+    "year": 2018,
+    "value": 43702.9976303165
+  },
+  {
+    "country": "United Kingdom",
+    "code": "GBR",
+    "indicator": "GDPpc",
+    "year": 2017,
+    "value": 40916.8115070354
+  },
+  {
+    "country": "United Kingdom",
+    "code": "GBR",
+    "indicator": "GDPpc",
+    "year": 2016,
+    "value": 41257.9085545556
+  },
+  {
+    "country": "United Kingdom",
+    "code": "GBR",
+    "indicator": "GDPpc",
+    "year": 2015,
+    "value": 45255.3449216209
+  },
+  {
+    "country": "India",
+    "code": "IND",
+    "indicator": "GDPpc",
+    "year": 2023,
+    "value": 2530.12031278204
+  },
+  {
+    "country": "India",
+    "code": "IND",
+    "indicator": "GDPpc",
+    "year": 2022,
+    "value": 2347.44829434623
+  },
+  {
+    "country": "India",
+    "code": "IND",
+    "indicator": "GDPpc",
+    "year": 2021,
+    "value": 2239.61384367482
+  },
+  {
+    "country": "India",
+    "code": "IND",
+    "indicator": "GDPpc",
+    "year": 2020,
+    "value": 1907.04251637669
+  },
+  {
+    "country": "India",
+    "code": "IND",
+    "indicator": "GDPpc",
+    "year": 2019,
+    "value": 2041.42863698585
+  },
+  {
+    "country": "India",
+    "code": "IND",
+    "indicator": "GDPpc",
+    "year": 2018,
+    "value": 1966.25455171679
+  },
+  {
+    "country": "India",
+    "code": "IND",
+    "indicator": "GDPpc",
+    "year": 2017,
+    "value": 1950.10468280866
+  },
+  {
+    "country": "India",
+    "code": "IND",
+    "indicator": "GDPpc",
+    "year": 2016,
+    "value": 1707.50892912243
+  },
+  {
+    "country": "India",
+    "code": "IND",
+    "indicator": "GDPpc",
+    "year": 2015,
+    "value": 1583.99815907985
+  },
+  {
+    "country": "Japan",
+    "code": "JPN",
+    "indicator": "GDPpc",
+    "year": 2023,
+    "value": 33836.1756271617
+  },
+  {
+    "country": "Japan",
+    "code": "JPN",
+    "indicator": "GDPpc",
+    "year": 2022,
+    "value": 34065.6438962526
+  },
+  {
+    "country": "Japan",
+    "code": "JPN",
+    "indicator": "GDPpc",
+    "year": 2021,
+    "value": 40094.5599795288
+  },
+  {
+    "country": "Japan",
+    "code": "JPN",
+    "indicator": "GDPpc",
+    "year": 2020,
+    "value": 40028.7341726762
+  },
+  {
+    "country": "Japan",
+    "code": "JPN",
+    "indicator": "GDPpc",
+    "year": 2019,
+    "value": 40415.9567649547
+  },
+  {
+    "country": "Japan",
+    "code": "JPN",
+    "indicator": "GDPpc",
+    "year": 2018,
+    "value": 39751.1330982711
+  },
+  {
+    "country": "Japan",
+    "code": "JPN",
+    "indicator": "GDPpc",
+    "year": 2017,
+    "value": 38834.0529341227
+  },
+  {
+    "country": "Japan",
+    "code": "JPN",
+    "indicator": "GDPpc",
+    "year": 2016,
+    "value": 39375.4731620781
+  },
+  {
+    "country": "Japan",
+    "code": "JPN",
+    "indicator": "GDPpc",
+    "year": 2015,
+    "value": 34960.6393843385
+  },
+  {
+    "country": "Korea, Rep.",
+    "code": "KOR",
+    "indicator": "GDPpc",
+    "year": 2023,
+    "value": 35674.095995632
+  },
+  {
+    "country": "Korea, Rep.",
+    "code": "KOR",
+    "indicator": "GDPpc",
+    "year": 2022,
+    "value": 34822.4048404971
+  },
+  {
+    "country": "Korea, Rep.",
+    "code": "KOR",
+    "indicator": "GDPpc",
+    "year": 2021,
+    "value": 37518.4635305697
+  },
+  {
+    "country": "Korea, Rep.",
+    "code": "KOR",
+    "indicator": "GDPpc",
+    "year": 2020,
+    "value": 33645.7719545073
+  },
+  {
+    "country": "Korea, Rep.",
+    "code": "KOR",
+    "indicator": "GDPpc",
+    "year": 2019,
+    "value": 33826.9443301597
+  },
+  {
+    "country": "Korea, Rep.",
+    "code": "KOR",
+    "indicator": "GDPpc",
+    "year": 2018,
+    "value": 35363.9508228687
+  },
+  {
+    "country": "Korea, Rep.",
+    "code": "KOR",
+    "indicator": "GDPpc",
+    "year": 2017,
+    "value": 33296.9845439195
+  },
+  {
+    "country": "Korea, Rep.",
+    "code": "KOR",
+    "indicator": "GDPpc",
+    "year": 2016,
+    "value": 30832.0628072516
+  },
+  {
+    "country": "Korea, Rep.",
+    "code": "KOR",
+    "indicator": "GDPpc",
+    "year": 2015,
+    "value": 30171.7906545222
+  },
+  {
+    "country": "United States",
+    "code": "USA",
+    "indicator": "GDPpc",
+    "year": 2023,
+    "value": 81032.262117545
+  },
+  {
+    "country": "United States",
+    "code": "USA",
+    "indicator": "GDPpc",
+    "year": 2022,
+    "value": 76657.2488844403
+  },
+  {
+    "country": "United States",
+    "code": "USA",
+    "indicator": "GDPpc",
+    "year": 2021,
+    "value": 70205.050916026
+  },
+  {
+    "country": "United States",
+    "code": "USA",
+    "indicator": "GDPpc",
+    "year": 2020,
+    "value": 63515.9491807833
+  },
+  {
+    "country": "United States",
+    "code": "USA",
+    "indicator": "GDPpc",
+    "year": 2019,
+    "value": 64746.4506778863
+  },
+  {
+    "country": "United States",
+    "code": "USA",
+    "indicator": "GDPpc",
+    "year": 2018,
+    "value": 62499.8744390068
+  },
+  {
+    "country": "United States",
+    "code": "USA",
+    "indicator": "GDPpc",
+    "year": 2017,
+    "value": 59635.0984397965
+  },
+  {
+    "country": "United States",
+    "code": "USA",
+    "indicator": "GDPpc",
+    "year": 2016,
+    "value": 57638.1018367192
+  },
+  {
+    "country": "United States",
+    "code": "USA",
+    "indicator": "GDPpc",
+    "year": 2015,
+    "value": 56572.9188996063
+  },
+  {
+    "country": "Australia",
+    "code": "AUS",
+    "indicator": "Urban",
+    "year": 2023,
+    "value": 87.4866955653765
+  },
+  {
+    "country": "Australia",
+    "code": "AUS",
+    "indicator": "Urban",
+    "year": 2022,
+    "value": 87.3343268253813
+  },
+  {
+    "country": "Australia",
+    "code": "AUS",
+    "indicator": "Urban",
+    "year": 2021,
+    "value": 87.2353407632761
+  },
+  {
+    "country": "Australia",
+    "code": "AUS",
+    "indicator": "Urban",
+    "year": 2020,
+    "value": 87.2713470458985
+  },
+  {
+    "country": "Australia",
+    "code": "AUS",
+    "indicator": "Urban",
+    "year": 2019,
+    "value": 87.3019647888406
+  },
+  {
+    "country": "Australia",
+    "code": "AUS",
+    "indicator": "Urban",
+    "year": 2018,
+    "value": 87.2267680845925
+  },
+  {
+    "country": "Australia",
+    "code": "AUS",
+    "indicator": "Urban",
+    "year": 2017,
+    "value": 87.12809266445
+  },
+  {
+    "country": "Australia",
+    "code": "AUS",
+    "indicator": "Urban",
+    "year": 2016,
+    "value": 87.0166295249235
+  },
+  {
+    "country": "Australia",
+    "code": "AUS",
+    "indicator": "Urban",
+    "year": 2015,
+    "value": 86.8778642539361
+  },
+  {
+    "country": "Brazil",
+    "code": "BRA",
+    "indicator": "Urban",
+    "year": 2023,
+    "value": 87.6159710235763
+  },
+  {
+    "country": "Brazil",
+    "code": "BRA",
+    "indicator": "Urban",
+    "year": 2022,
+    "value": 87.349556243881
+  },
+  {
+    "country": "Brazil",
+    "code": "BRA",
+    "indicator": "Urban",
+    "year": 2021,
+    "value": 87.1360781715439
+  },
+  {
+    "country": "Brazil",
+    "code": "BRA",
+    "indicator": "Urban",
+    "year": 2020,
+    "value": 86.9112186503004
+  },
+  {
+    "country": "Brazil",
+    "code": "BRA",
+    "indicator": "Urban",
+    "year": 2019,
+    "value": 86.6797991084296
+  },
+  {
+    "country": "Brazil",
+    "code": "BRA",
+    "indicator": "Urban",
+    "year": 2018,
+    "value": 86.4420719945072
+  },
+  {
+    "country": "Brazil",
+    "code": "BRA",
+    "indicator": "Urban",
+    "year": 2017,
+    "value": 86.1982897571091
+  },
+  {
+    "country": "Brazil",
+    "code": "BRA",
+    "indicator": "Urban",
+    "year": 2016,
+    "value": 85.9487048448108
+  },
+  {
+    "country": "Brazil",
+    "code": "BRA",
+    "indicator": "Urban",
+    "year": 2015,
+    "value": 85.6935697061881
+  },
+  {
+    "country": "China",
+    "code": "CHN",
+    "indicator": "Urban",
+    "year": 2023,
+    "value": 65.5301448035523
+  },
+  {
+    "country": "China",
+    "code": "CHN",
+    "indicator": "Urban",
+    "year": 2022,
+    "value": 65.2176361083984
+  },
+  {
+    "country": "China",
+    "code": "CHN",
+    "indicator": "Urban",
+    "year": 2021,
+    "value": 64.721076965332
+  },
+  {
+    "country": "China",
+    "code": "CHN",
+    "indicator": "Urban",
+    "year": 2020,
+    "value": 63.5234230266258
+  },
+  {
+    "country": "China",
+    "code": "CHN",
+    "indicator": "Urban",
+    "year": 2019,
+    "value": 62.7099151611328
+  },
+  {
+    "country": "China",
+    "code": "CHN",
+    "indicator": "Urban",
+    "year": 2018,
+    "value": 61.5001983642578
+  },
+  {
+    "country": "China",
+    "code": "CHN",
+    "indicator": "Urban",
+    "year": 2017,
+    "value": 60.2402687072754
+  },
+  {
+    "country": "China",
+    "code": "CHN",
+    "indicator": "Urban",
+    "year": 2016,
+    "value": 58.8399238586426
+  },
+  {
+    "country": "China",
+    "code": "CHN",
+    "indicator": "Urban",
+    "year": 2015,
+    "value": 57.3297843933105
+  },
+  {
+    "country": "Germany",
+    "code": "DEU",
+    "indicator": "Urban",
+    "year": 2023,
+    "value": 81.9034366692129
+  },
+  {
+    "country": "Germany",
+    "code": "DEU",
+    "indicator": "Urban",
+    "year": 2022,
+    "value": 81.7867852780995
+  },
+  {
+    "country": "Germany",
+    "code": "DEU",
+    "indicator": "Urban",
+    "year": 2021,
+    "value": 81.6325870653934
+  },
+  {
+    "country": "Germany",
+    "code": "DEU",
+    "indicator": "Urban",
+    "year": 2020,
+    "value": 81.4700055002738
+  },
+  {
+    "country": "Germany",
+    "code": "DEU",
+    "indicator": "Urban",
+    "year": 2019,
+    "value": 81.3053991689039
+  },
+  {
+    "country": "Germany",
+    "code": "DEU",
+    "indicator": "Urban",
+    "year": 2018,
+    "value": 81.1423036204018
+  },
+  {
+    "country": "Germany",
+    "code": "DEU",
+    "indicator": "Urban",
+    "year": 2017,
+    "value": 80.9842544038853
+  },
+  {
+    "country": "Germany",
+    "code": "DEU",
+    "indicator": "Urban",
+    "year": 2016,
+    "value": 80.8347870684725
+  },
+  {
+    "country": "Germany",
+    "code": "DEU",
+    "indicator": "Urban",
+    "year": 2015,
+    "value": 80.6974371632814
+  },
+  {
+    "country": "France",
+    "code": "FRA",
+    "indicator": "Urban",
+    "year": 2023,
+    "value": 78.7804323126547
+  },
+  {
+    "country": "France",
+    "code": "FRA",
+    "indicator": "Urban",
+    "year": 2022,
+    "value": 78.7591921123356
+  },
+  {
+    "country": "France",
+    "code": "FRA",
+    "indicator": "Urban",
+    "year": 2021,
+    "value": 78.7364603392338
+  },
+  {
+    "country": "France",
+    "code": "FRA",
+    "indicator": "Urban",
+    "year": 2020,
+    "value": 78.7119131765249
+  },
+  {
+    "country": "France",
+    "code": "FRA",
+    "indicator": "Urban",
+    "year": 2019,
+    "value": 78.6890784549356
+  },
+  {
+    "country": "France",
+    "code": "FRA",
+    "indicator": "Urban",
+    "year": 2018,
+    "value": 78.6714432536599
+  },
+  {
+    "country": "France",
+    "code": "FRA",
+    "indicator": "Urban",
+    "year": 2017,
+    "value": 78.6467804026368
+  },
+  {
+    "country": "France",
+    "code": "FRA",
+    "indicator": "Urban",
+    "year": 2016,
+    "value": 78.5999114705779
+  },
+  {
+    "country": "France",
+    "code": "FRA",
+    "indicator": "Urban",
+    "year": 2015,
+    "value": 77.7610919150066
+  },
+  {
+    "country": "United Kingdom",
+    "code": "GBR",
+    "indicator": "Urban",
+    "year": 2023,
+    "value": 83.1601932891335
+  },
+  {
+    "country": "United Kingdom",
+    "code": "GBR",
+    "indicator": "Urban",
+    "year": 2022,
+    "value": 83.0753982997505
+  },
+  {
+    "country": "United Kingdom",
+    "code": "GBR",
+    "indicator": "Urban",
+    "year": 2021,
+    "value": 82.9886431523641
+  },
+  {
+    "country": "United Kingdom",
+    "code": "GBR",
+    "indicator": "Urban",
+    "year": 2020,
+    "value": 82.9000015258789
+  },
+  {
+    "country": "United Kingdom",
+    "code": "GBR",
+    "indicator": "Urban",
+    "year": 2019,
+    "value": 82.6699420738913
+  },
+  {
+    "country": "United Kingdom",
+    "code": "GBR",
+    "indicator": "Urban",
+    "year": 2018,
+    "value": 82.4465657551295
+  },
+  {
+    "country": "United Kingdom",
+    "code": "GBR",
+    "indicator": "Urban",
+    "year": 2017,
+    "value": 82.23065673273
+  },
+  {
+    "country": "United Kingdom",
+    "code": "GBR",
+    "indicator": "Urban",
+    "year": 2016,
+    "value": 82.0229991698295
+  },
+  {
+    "country": "United Kingdom",
+    "code": "GBR",
+    "indicator": "Urban",
+    "year": 2015,
+    "value": 81.8243772295647
+  },
+  {
+    "country": "India",
+    "code": "IND",
+    "indicator": "Urban",
+    "year": 2023,
+    "value": 35.0676918424186
+  },
+  {
+    "country": "India",
+    "code": "IND",
+    "indicator": "Urban",
+    "year": 2022,
+    "value": 34.7555673994206
+  },
+  {
+    "country": "India",
+    "code": "IND",
+    "indicator": "Urban",
+    "year": 2021,
+    "value": 34.4425517181304
+  },
+  {
+    "country": "India",
+    "code": "IND",
+    "indicator": "Urban",
+    "year": 2020,
+    "value": 34.1286726088333
+  },
+  {
+    "country": "India",
+    "code": "IND",
+    "indicator": "Urban",
+    "year": 2019,
+    "value": 33.8139578818147
+  },
+  {
+    "country": "India",
+    "code": "IND",
+    "indicator": "Urban",
+    "year": 2018,
+    "value": 33.4984353473598
+  },
+  {
+    "country": "India",
+    "code": "IND",
+    "indicator": "Urban",
+    "year": 2017,
+    "value": 33.1821328157539
+  },
+  {
+    "country": "India",
+    "code": "IND",
+    "indicator": "Urban",
+    "year": 2016,
+    "value": 32.8650780972823
+  },
+  {
+    "country": "India",
+    "code": "IND",
+    "indicator": "Urban",
+    "year": 2015,
+    "value": 32.5472990022299
+  },
+  {
+    "country": "Japan",
+    "code": "JPN",
+    "indicator": "Urban",
+    "year": 2023,
+    "value": 92.0826903891473
+  },
+  {
+    "country": "Japan",
+    "code": "JPN",
+    "indicator": "Urban",
+    "year": 2022,
+    "value": 91.9776532428406
+  },
+  {
+    "country": "Japan",
+    "code": "JPN",
+    "indicator": "Urban",
+    "year": 2021,
+    "value": 91.8741049279527
+  },
+  {
+    "country": "Japan",
+    "code": "JPN",
+    "indicator": "Urban",
+    "year": 2020,
+    "value": 91.7809926267889
+  },
+  {
+    "country": "Japan",
+    "code": "JPN",
+    "indicator": "Urban",
+    "year": 2019,
+    "value": 91.7164207898107
+  },
+  {
+    "country": "Japan",
+    "code": "JPN",
+    "indicator": "Urban",
+    "year": 2018,
+    "value": 91.6377318609728
+  },
+  {
+    "country": "Japan",
+    "code": "JPN",
+    "indicator": "Urban",
+    "year": 2017,
+    "value": 91.5498419685883
+  },
+  {
+    "country": "Japan",
+    "code": "JPN",
+    "indicator": "Urban",
+    "year": 2016,
+    "value": 91.4541254852142
+  },
+  {
+    "country": "Japan",
+    "code": "JPN",
+    "indicator": "Urban",
+    "year": 2015,
+    "value": 91.3532644103625
+  },
+  {
+    "country": "Korea, Rep.",
+    "code": "KOR",
+    "indicator": "Urban",
+    "year": 2023,
+    "value": 81.1645551720421
+  },
+  {
+    "country": "Korea, Rep.",
+    "code": "KOR",
+    "indicator": "Urban",
+    "year": 2022,
+    "value": 81.1624941626873
+  },
+  {
+    "country": "Korea, Rep.",
+    "code": "KOR",
+    "indicator": "Urban",
+    "year": 2021,
+    "value": 81.1616526507785
+  },
+  {
+    "country": "Korea, Rep.",
+    "code": "KOR",
+    "indicator": "Urban",
+    "year": 2020,
+    "value": 81.1759595622913
+  },
+  {
+    "country": "Korea, Rep.",
+    "code": "KOR",
+    "indicator": "Urban",
+    "year": 2019,
+    "value": 81.2901063535619
+  },
+  {
+    "country": "Korea, Rep.",
+    "code": "KOR",
+    "indicator": "Urban",
+    "year": 2018,
+    "value": 81.3823523035196
+  },
+  {
+    "country": "Korea, Rep.",
+    "code": "KOR",
+    "indicator": "Urban",
+    "year": 2017,
+    "value": 81.471030429984
+  },
+  {
+    "country": "Korea, Rep.",
+    "code": "KOR",
+    "indicator": "Urban",
+    "year": 2016,
+    "value": 81.5559241797057
+  },
+  {
+    "country": "Korea, Rep.",
+    "code": "KOR",
+    "indicator": "Urban",
+    "year": 2015,
+    "value": 81.639489860678
+  },
+  {
+    "country": "United States",
+    "code": "USA",
+    "indicator": "Urban",
+    "year": 2023,
+    "value": 80.071561119178
+  },
+  {
+    "country": "United States",
+    "code": "USA",
+    "indicator": "Urban",
+    "year": 2022,
+    "value": 80.0324978239707
+  },
+  {
+    "country": "United States",
+    "code": "USA",
+    "indicator": "Urban",
+    "year": 2021,
+    "value": 80.0074765140272
+  },
+  {
+    "country": "United States",
+    "code": "USA",
+    "indicator": "Urban",
+    "year": 2020,
+    "value": 79.997451762548
+  },
+  {
+    "country": "United States",
+    "code": "USA",
+    "indicator": "Urban",
+    "year": 2019,
+    "value": 80.1304793353594
+  },
+  {
+    "country": "United States",
+    "code": "USA",
+    "indicator": "Urban",
+    "year": 2018,
+    "value": 80.2804567987377
+  },
+  {
+    "country": "United States",
+    "code": "USA",
+    "indicator": "Urban",
+    "year": 2017,
+    "value": 80.4018678392891
+  },
+  {
+    "country": "United States",
+    "code": "USA",
+    "indicator": "Urban",
+    "year": 2016,
+    "value": 80.4976645324131
+  },
+  {
+    "country": "United States",
+    "code": "USA",
+    "indicator": "Urban",
+    "year": 2015,
+    "value": 80.5707989535091
+  }
+]

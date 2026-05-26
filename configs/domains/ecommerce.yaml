@@ -1,0 +1,65 @@
+domain: ecommerce
+description: "E-commerce order data domain"
+schemas:
+  - ecommerce_order_v1
+
+data_sources:
+  - gittables
+  - openml
+  - nyc_open_data
+
+languages:
+  - zh_cn
+  - en
+
+typical_formats:
+  - csv
+  - excel
+  - json
+  - jsonl
+
+field_aliases:
+  order_id:
+    zh_cn: ["订单号", "订单编号", "单号", "订单ID", "编号"]
+    zh_tw: ["訂單編號", "訂單號", "單號"]
+    en: ["order_id", "order no.", "orderNo", "id", "order_number", "order_num", "oid"]
+  customer_name:
+    zh_cn: ["客户", "客户名称", "客户姓名", "买家", "收货人", "联系人"]
+    zh_tw: ["客戶", "客戶名稱", "買家", "收貨人"]
+    en: ["customer", "buyer", "name", "customer_name", "cust_name", "client"]
+  customer_phone:
+    zh_cn: ["手机号", "联系电话", "电话", "客户电话", "手机", "联系方式"]
+    zh_tw: ["手機", "聯絡電話", "客戶電話", "手機號碼"]
+    en: ["phone", "mobile", "contact", "customer_phone", "tel", "telephone"]
+  order_date:
+    zh_cn: ["下单时间", "订单日期", "日期", "创建时间", "下单日期"]
+    zh_tw: ["下單時間", "訂單日期", "日期", "建立時間"]
+    en: ["date", "order_date", "created_at", "createdAt", "create_time", "order_time"]
+  item_name:
+    zh_cn: ["商品名", "商品", "产品", "品名", "商品名称", "物品"]
+    zh_tw: ["商品名", "商品", "產品", "品名"]
+    en: ["item", "product", "item_name", "product_name", "goods"]
+  quantity:
+    zh_cn: ["数量", "件数", "购买数量", "订购量"]
+    zh_tw: ["數量", "件數", "購買數量"]
+    en: ["qty", "quantity", "count", "num", "amount_qty"]
+  amount:
+    zh_cn: ["金额", "总价", "付款金额", "订单金额", "价格", "总金额"]
+    zh_tw: ["金額", "總價", "付款金額", "訂單金額"]
+    en: ["amount", "total", "price", "amt", "payment", "total_amount", "sum"]
+  currency:
+    zh_cn: ["币种", "货币", "货币类型"]
+    zh_tw: ["幣種", "貨幣"]
+    en: ["currency", "cur", "ccy", "money_type"]
+  status:
+    zh_cn: ["状态", "订单状态", "处理状态"]
+    zh_tw: ["狀態", "訂單狀態"]
+    en: ["status", "state", "order_status", "order_state"]
+
+enum_aliases:
+  status:
+    paid: ["已支付", "已付款", "完成付款", "paid", "completed_payment"]
+    pending: ["待支付", "未付款", "待处理", "pending", "unpaid"]
+    shipped: ["已发货", "运输中", "已出货", "shipped", "in_transit"]
+    cancelled: ["已取消", "取消", "作废", "cancelled", "canceled"]
+    refunded: ["已退款", "退款", "已退货", "refunded", "returned"]

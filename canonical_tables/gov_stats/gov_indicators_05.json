@@ -1,0 +1,830 @@
+[
+  {
+    "region": "河北省",
+    "year": 2018,
+    "indicator_name": "失业率",
+    "indicator_value": 66.76,
+    "unit": "%",
+    "source": "国家统计局",
+    "update_time": "2019-03-19"
+  },
+  {
+    "region": "北京市",
+    "year": 2021,
+    "indicator_name": "社会消费品零售总额",
+    "indicator_value": 47125.46,
+    "unit": "亿元",
+    "source": "地方统计局",
+    "update_time": "2022-03-13"
+  },
+  {
+    "region": "广东省",
+    "year": 2022,
+    "indicator_name": "GDP总量",
+    "indicator_value": 37936.19,
+    "unit": "亿元",
+    "source": "财政部",
+    "update_time": "2023-03-14"
+  },
+  {
+    "region": "河北省",
+    "year": 2024,
+    "indicator_name": "CPI同比增长",
+    "indicator_value": 51.45,
+    "unit": "%",
+    "source": "国家统计局",
+    "update_time": "2025-03-27"
+  },
+  {
+    "region": "四川省",
+    "year": 2022,
+    "indicator_name": "人均GDP",
+    "indicator_value": 42740.35,
+    "unit": "元/人",
+    "source": "地方统计局",
+    "update_time": "2023-03-12"
+  },
+  {
+    "region": "湖北省",
+    "year": 2021,
+    "indicator_name": "PPI同比增长",
+    "indicator_value": 40.3,
+    "unit": "%",
+    "source": "发改委",
+    "update_time": "2022-03-06"
+  },
+  {
+    "region": "安徽省",
+    "year": 2018,
+    "indicator_name": "财政收入",
+    "indicator_value": 65958.67,
+    "unit": "亿元",
+    "source": "国家统计局",
+    "update_time": "2019-03-13"
+  },
+  {
+    "region": "河南省",
+    "year": 2022,
+    "indicator_name": "CPI同比增长",
+    "indicator_value": 52.98,
+    "unit": "%",
+    "source": "财政部",
+    "update_time": "2023-03-17"
+  },
+  {
+    "region": "安徽省",
+    "year": 2024,
+    "indicator_name": "失业率",
+    "indicator_value": 30.75,
+    "unit": "%",
+    "source": "国家统计局",
+    "update_time": "2025-03-09"
+  },
+  {
+    "region": "河北省",
+    "year": 2021,
+    "indicator_name": "工业增加值",
+    "indicator_value": 4278.64,
+    "unit": "亿元",
+    "source": "地方统计局",
+    "update_time": "2022-03-20"
+  },
+  {
+    "region": "辽宁省",
+    "year": 2018,
+    "indicator_name": "固定资产投资",
+    "indicator_value": 33145.35,
+    "unit": "亿元",
+    "source": "国家统计局",
+    "update_time": "2019-03-03"
+  },
+  {
+    "region": "四川省",
+    "year": 2022,
+    "indicator_name": "失业率",
+    "indicator_value": 26.12,
+    "unit": "%",
+    "source": "发改委",
+    "update_time": "2023-03-10"
+  },
+  {
+    "region": "湖北省",
+    "year": 2021,
+    "indicator_name": "财政收入",
+    "indicator_value": 85365.34,
+    "unit": "亿元",
+    "source": "发改委",
+    "update_time": "2022-03-22"
+  },
+  {
+    "region": "浙江省",
+    "year": 2018,
+    "indicator_name": "失业率",
+    "indicator_value": 28.06,
+    "unit": "%",
+    "source": "国家统计局",
+    "update_time": "2019-03-27"
+  },
+  {
+    "region": "北京市",
+    "year": 2022,
+    "indicator_name": "失业率",
+    "indicator_value": 43.04,
+    "unit": "%",
+    "source": "国家统计局",
+    "update_time": "2023-03-02"
+  },
+  {
+    "region": "福建省",
+    "year": 2023,
+    "indicator_name": "社会消费品零售总额",
+    "indicator_value": 65022.73,
+    "unit": "亿元",
+    "source": "国家统计局",
+    "update_time": "2024-03-14"
+  },
+  {
+    "region": "河北省",
+    "year": 2018,
+    "indicator_name": "城镇化率",
+    "indicator_value": 39.37,
+    "unit": "%",
+    "source": "发改委",
+    "update_time": "2019-03-17"
+  },
+  {
+    "region": "陕西省",
+    "year": 2020,
+    "indicator_name": "人均GDP",
+    "indicator_value": 77060.69,
+    "unit": "元/人",
+    "source": "地方统计局",
+    "update_time": "2021-03-03"
+  },
+  {
+    "region": "四川省",
+    "year": 2021,
+    "indicator_name": "城镇化率",
+    "indicator_value": 15.78,
+    "unit": "%",
+    "source": "国家统计局",
+    "update_time": "2022-03-23"
+  },
+  {
+    "region": "四川省",
+    "year": 2022,
+    "indicator_name": "社会消费品零售总额",
+    "indicator_value": 54593.92,
+    "unit": "亿元",
+    "source": "财政部",
+    "update_time": "2023-03-12"
+  },
+  {
+    "region": "安徽省",
+    "year": 2020,
+    "indicator_name": "进出口总额",
+    "indicator_value": 37816.54,
+    "unit": "亿美元",
+    "source": "财政部",
+    "update_time": "2021-03-13"
+  },
+  {
+    "region": "安徽省",
+    "year": 2023,
+    "indicator_name": "失业率",
+    "indicator_value": 74.47,
+    "unit": "%",
+    "source": "国家统计局",
+    "update_time": "2024-03-27"
+  },
+  {
+    "region": "江苏省",
+    "year": 2020,
+    "indicator_name": "CPI同比增长",
+    "indicator_value": 50.63,
+    "unit": "%",
+    "source": "发改委",
+    "update_time": "2021-03-14"
+  },
+  {
+    "region": "山东省",
+    "year": 2018,
+    "indicator_name": "工业增加值",
+    "indicator_value": 13633.09,
+    "unit": "亿元",
+    "source": "国家统计局",
+    "update_time": "2019-03-12"
+  },
+  {
+    "region": "河北省",
+    "year": 2022,
+    "indicator_name": "固定资产投资",
+    "indicator_value": 22290.85,
+    "unit": "亿元",
+    "source": "国家统计局",
+    "update_time": "2023-03-28"
+  },
+  {
+    "region": "广东省",
+    "year": 2019,
+    "indicator_name": "CPI同比增长",
+    "indicator_value": 59.79,
+    "unit": "%",
+    "source": "地方统计局",
+    "update_time": "2020-03-20"
+  },
+  {
+    "region": "河北省",
+    "year": 2022,
+    "indicator_name": "财政收入",
+    "indicator_value": 80138.3,
+    "unit": "亿元",
+    "source": "发改委",
+    "update_time": "2023-03-16"
+  },
+  {
+    "region": "辽宁省",
+    "year": 2021,
+    "indicator_name": "社会消费品零售总额",
+    "indicator_value": 10683.02,
+    "unit": "亿元",
+    "source": "地方统计局",
+    "update_time": "2022-03-16"
+  },
+  {
+    "region": "浙江省",
+    "year": 2023,
+    "indicator_name": "社会消费品零售总额",
+    "indicator_value": 84226.82,
+    "unit": "亿元",
+    "source": "国家统计局",
+    "update_time": "2024-03-10"
+  },
+  {
+    "region": "湖北省",
+    "year": 2018,
+    "indicator_name": "CPI同比增长",
+    "indicator_value": 44.63,
+    "unit": "%",
+    "source": "地方统计局",
+    "update_time": "2019-03-16"
+  },
+  {
+    "region": "广东省",
+    "year": 2021,
+    "indicator_name": "固定资产投资",
+    "indicator_value": 30636.4,
+    "unit": "亿元",
+    "source": "财政部",
+    "update_time": "2022-03-25"
+  },
+  {
+    "region": "北京市",
+    "year": 2021,
+    "indicator_name": "CPI同比增长",
+    "indicator_value": 74.78,
+    "unit": "%",
+    "source": "地方统计局",
+    "update_time": "2022-03-24"
+  },
+  {
+    "region": "河南省",
+    "year": 2024,
+    "indicator_name": "进出口总额",
+    "indicator_value": 48346.29,
+    "unit": "亿美元",
+    "source": "财政部",
+    "update_time": "2025-03-12"
+  },
+  {
+    "region": "河南省",
+    "year": 2019,
+    "indicator_name": "人均可支配收入",
+    "indicator_value": 77960.61,
+    "unit": "元/人",
+    "source": "国家统计局",
+    "update_time": "2020-03-04"
+  },
+  {
+    "region": "湖北省",
+    "year": 2022,
+    "indicator_name": "进出口总额",
+    "indicator_value": 48832.82,
+    "unit": "亿美元",
+    "source": "财政部",
+    "update_time": "2023-03-03"
+  },
+  {
+    "region": "河南省",
+    "year": 2018,
+    "indicator_name": "城镇化率",
+    "indicator_value": 24.69,
+    "unit": "%",
+    "source": "国家统计局",
+    "update_time": "2019-03-04"
+  },
+  {
+    "region": "陕西省",
+    "year": 2023,
+    "indicator_name": "失业率",
+    "indicator_value": 57.62,
+    "unit": "%",
+    "source": "国家统计局",
+    "update_time": "2024-03-02"
+  },
+  {
+    "region": "上海市",
+    "year": 2020,
+    "indicator_name": "社会消费品零售总额",
+    "indicator_value": 2913.68,
+    "unit": "亿元",
+    "source": "发改委",
+    "update_time": "2021-03-15"
+  },
+  {
+    "region": "广东省",
+    "year": 2023,
+    "indicator_name": "人均GDP",
+    "indicator_value": 73478.0,
+    "unit": "元/人",
+    "source": "国家统计局",
+    "update_time": "2024-03-08"
+  },
+  {
+    "region": "河南省",
+    "year": 2023,
+    "indicator_name": "工业增加值",
+    "indicator_value": 6116.09,
+    "unit": "亿元",
+    "source": "国家统计局",
+    "update_time": "2024-03-01"
+  },
+  {
+    "region": "上海市",
+    "year": 2024,
+    "indicator_name": "固定资产投资",
+    "indicator_value": 36904.51,
+    "unit": "亿元",
+    "source": "财政部",
+    "update_time": "2025-03-22"
+  },
+  {
+    "region": "山东省",
+    "year": 2020,
+    "indicator_name": "CPI同比增长",
+    "indicator_value": 16.05,
+    "unit": "%",
+    "source": "地方统计局",
+    "update_time": "2021-03-14"
+  },
+  {
+    "region": "浙江省",
+    "year": 2019,
+    "indicator_name": "CPI同比增长",
+    "indicator_value": 58.17,
+    "unit": "%",
+    "source": "发改委",
+    "update_time": "2020-03-15"
+  },
+  {
+    "region": "四川省",
+    "year": 2020,
+    "indicator_name": "失业率",
+    "indicator_value": 51.35,
+    "unit": "%",
+    "source": "国家统计局",
+    "update_time": "2021-03-10"
+  },
+  {
+    "region": "湖南省",
+    "year": 2020,
+    "indicator_name": "失业率",
+    "indicator_value": 68.77,
+    "unit": "%",
+    "source": "地方统计局",
+    "update_time": "2021-03-08"
+  },
+  {
+    "region": "辽宁省",
+    "year": 2018,
+    "indicator_name": "人均可支配收入",
+    "indicator_value": 65879.93,
+    "unit": "元/人",
+    "source": "国家统计局",
+    "update_time": "2019-03-01"
+  },
+  {
+    "region": "江苏省",
+    "year": 2018,
+    "indicator_name": "GDP总量",
+    "indicator_value": 72834.27,
+    "unit": "亿元",
+    "source": "财政部",
+    "update_time": "2019-03-06"
+  },
+  {
+    "region": "上海市",
+    "year": 2022,
+    "indicator_name": "人均GDP",
+    "indicator_value": 76797.49,
+    "unit": "元/人",
+    "source": "地方统计局",
+    "update_time": "2023-03-23"
+  },
+  {
+    "region": "浙江省",
+    "year": 2019,
+    "indicator_name": "GDP总量",
+    "indicator_value": 75790.73,
+    "unit": "亿元",
+    "source": "地方统计局",
+    "update_time": "2020-03-13"
+  },
+  {
+    "region": "山东省",
+    "year": 2023,
+    "indicator_name": "社会消费品零售总额",
+    "indicator_value": 70886.17,
+    "unit": "亿元",
+    "source": "发改委",
+    "update_time": "2024-03-26"
+  },
+  {
+    "region": "湖南省",
+    "year": 2023,
+    "indicator_name": "PPI同比增长",
+    "indicator_value": 1.74,
+    "unit": "%",
+    "source": "发改委",
+    "update_time": "2024-03-03"
+  },
+  {
+    "region": "四川省",
+    "year": 2019,
+    "indicator_name": "城镇化率",
+    "indicator_value": 35.75,
+    "unit": "%",
+    "source": "国家统计局",
+    "update_time": "2020-03-23"
+  },
+  {
+    "region": "陕西省",
+    "year": 2018,
+    "indicator_name": "人均可支配收入",
+    "indicator_value": 74790.34,
+    "unit": "元/人",
+    "source": "财政部",
+    "update_time": "2019-03-10"
+  },
+  {
+    "region": "陕西省",
+    "year": 2021,
+    "indicator_name": "人均可支配收入",
+    "indicator_value": 71031.24,
+    "unit": "元/人",
+    "source": "财政部",
+    "update_time": "2022-03-07"
+  },
+  {
+    "region": "江苏省",
+    "year": 2019,
+    "indicator_name": "进出口总额",
+    "indicator_value": 43301.19,
+    "unit": "亿美元",
+    "source": "国家统计局",
+    "update_time": "2020-03-11"
+  },
+  {
+    "region": "安徽省",
+    "year": 2023,
+    "indicator_name": "人均可支配收入",
+    "indicator_value": 23535.87,
+    "unit": "元/人",
+    "source": "地方统计局",
+    "update_time": "2024-03-28"
+  },
+  {
+    "region": "安徽省",
+    "year": 2021,
+    "indicator_name": "GDP总量",
+    "indicator_value": 26823.51,
+    "unit": "亿元",
+    "source": "地方统计局",
+    "update_time": "2022-03-28"
+  },
+  {
+    "region": "辽宁省",
+    "year": 2021,
+    "indicator_name": "工业增加值",
+    "indicator_value": 18109.84,
+    "unit": "亿元",
+    "source": "发改委",
+    "update_time": "2022-03-09"
+  },
+  {
+    "region": "广东省",
+    "year": 2022,
+    "indicator_name": "GDP总量",
+    "indicator_value": 7808.79,
+    "unit": "亿元",
+    "source": "发改委",
+    "update_time": "2023-03-24"
+  },
+  {
+    "region": "北京市",
+    "year": 2021,
+    "indicator_name": "GDP总量",
+    "indicator_value": 61256.36,
+    "unit": "亿元",
+    "source": "财政部",
+    "update_time": "2022-03-14"
+  },
+  {
+    "region": "山东省",
+    "year": 2023,
+    "indicator_name": "失业率",
+    "indicator_value": 40.28,
+    "unit": "%",
+    "source": "国家统计局",
+    "update_time": "2024-03-21"
+  },
+  {
+    "region": "上海市",
+    "year": 2020,
+    "indicator_name": "进出口总额",
+    "indicator_value": 14670.21,
+    "unit": "亿美元",
+    "source": "地方统计局",
+    "update_time": "2021-03-15"
+  },
+  {
+    "region": "陕西省",
+    "year": 2020,
+    "indicator_name": "固定资产投资",
+    "indicator_value": 80014.28,
+    "unit": "亿元",
+    "source": "发改委",
+    "update_time": "2021-03-10"
+  },
+  {
+    "region": "辽宁省",
+    "year": 2018,
+    "indicator_name": "城镇化率",
+    "indicator_value": 60.07,
+    "unit": "%",
+    "source": "国家统计局",
+    "update_time": "2019-03-07"
+  },
+  {
+    "region": "浙江省",
+    "year": 2018,
+    "indicator_name": "PPI同比增长",
+    "indicator_value": 57.48,
+    "unit": "%",
+    "source": "国家统计局",
+    "update_time": "2019-03-20"
+  },
+  {
+    "region": "安徽省",
+    "year": 2021,
+    "indicator_name": "常住人口",
+    "indicator_value": 8313.75,
+    "unit": "万人",
+    "source": "地方统计局",
+    "update_time": "2022-03-06"
+  },
+  {
+    "region": "广东省",
+    "year": 2022,
+    "indicator_name": "常住人口",
+    "indicator_value": 5065.01,
+    "unit": "万人",
+    "source": "国家统计局",
+    "update_time": "2023-03-20"
+  },
+  {
+    "region": "浙江省",
+    "year": 2021,
+    "indicator_name": "PPI同比增长",
+    "indicator_value": 29.99,
+    "unit": "%",
+    "source": "国家统计局",
+    "update_time": "2022-03-15"
+  },
+  {
+    "region": "福建省",
+    "year": 2018,
+    "indicator_name": "常住人口",
+    "indicator_value": 8582.63,
+    "unit": "万人",
+    "source": "发改委",
+    "update_time": "2019-03-18"
+  },
+  {
+    "region": "四川省",
+    "year": 2022,
+    "indicator_name": "社会消费品零售总额",
+    "indicator_value": 67382.34,
+    "unit": "亿元",
+    "source": "财政部",
+    "update_time": "2023-03-25"
+  },
+  {
+    "region": "浙江省",
+    "year": 2021,
+    "indicator_name": "失业率",
+    "indicator_value": 20.86,
+    "unit": "%",
+    "source": "国家统计局",
+    "update_time": "2022-03-02"
+  },
+  {
+    "region": "安徽省",
+    "year": 2021,
+    "indicator_name": "财政收入",
+    "indicator_value": 99309.59,
+    "unit": "亿元",
+    "source": "地方统计局",
+    "update_time": "2022-03-06"
+  },
+  {
+    "region": "四川省",
+    "year": 2018,
+    "indicator_name": "工业增加值",
+    "indicator_value": 67818.46,
+    "unit": "亿元",
+    "source": "发改委",
+    "update_time": "2019-03-26"
+  },
+  {
+    "region": "陕西省",
+    "year": 2023,
+    "indicator_name": "人均GDP",
+    "indicator_value": 29495.97,
+    "unit": "元/人",
+    "source": "地方统计局",
+    "update_time": "2024-03-01"
+  },
+  {
+    "region": "河南省",
+    "year": 2024,
+    "indicator_name": "PPI同比增长",
+    "indicator_value": 67.08,
+    "unit": "%",
+    "source": "地方统计局",
+    "update_time": "2025-03-17"
+  },
+  {
+    "region": "河南省",
+    "year": 2021,
+    "indicator_name": "失业率",
+    "indicator_value": 52.14,
+    "unit": "%",
+    "source": "地方统计局",
+    "update_time": "2022-03-12"
+  },
+  {
+    "region": "河南省",
+    "year": 2024,
+    "indicator_name": "常住人口",
+    "indicator_value": 8650.83,
+    "unit": "万人",
+    "source": "发改委",
+    "update_time": "2025-03-27"
+  },
+  {
+    "region": "浙江省",
+    "year": 2022,
+    "indicator_name": "CPI同比增长",
+    "indicator_value": 76.36,
+    "unit": "%",
+    "source": "地方统计局",
+    "update_time": "2023-03-15"
+  },
+  {
+    "region": "辽宁省",
+    "year": 2024,
+    "indicator_name": "PPI同比增长",
+    "indicator_value": 67.16,
+    "unit": "%",
+    "source": "财政部",
+    "update_time": "2025-03-02"
+  },
+  {
+    "region": "河南省",
+    "year": 2019,
+    "indicator_name": "进出口总额",
+    "indicator_value": 47326.45,
+    "unit": "亿美元",
+    "source": "地方统计局",
+    "update_time": "2020-03-25"
+  },
+  {
+    "region": "福建省",
+    "year": 2018,
+    "indicator_name": "社会消费品零售总额",
+    "indicator_value": 64663.72,
+    "unit": "亿元",
+    "source": "发改委",
+    "update_time": "2019-03-20"
+  },
+  {
+    "region": "湖北省",
+    "year": 2021,
+    "indicator_name": "常住人口",
+    "indicator_value": 2754.34,
+    "unit": "万人",
+    "source": "国家统计局",
+    "update_time": "2022-03-22"
+  },
+  {
+    "region": "广东省",
+    "year": 2019,
+    "indicator_name": "PPI同比增长",
+    "indicator_value": 27.43,
+    "unit": "%",
+    "source": "地方统计局",
+    "update_time": "2020-03-13"
+  },
+  {
+    "region": "上海市",
+    "year": 2023,
+    "indicator_name": "CPI同比增长",
+    "indicator_value": 49.3,
+    "unit": "%",
+    "source": "发改委",
+    "update_time": "2024-03-12"
+  },
+  {
+    "region": "河北省",
+    "year": 2020,
+    "indicator_name": "财政收入",
+    "indicator_value": 90538.98,
+    "unit": "亿元",
+    "source": "财政部",
+    "update_time": "2021-03-19"
+  },
+  {
+    "region": "江苏省",
+    "year": 2021,
+    "indicator_name": "失业率",
+    "indicator_value": 15.06,
+    "unit": "%",
+    "source": "地方统计局",
+    "update_time": "2022-03-11"
+  },
+  {
+    "region": "安徽省",
+    "year": 2022,
+    "indicator_name": "城镇化率",
+    "indicator_value": 75.77,
+    "unit": "%",
+    "source": "国家统计局",
+    "update_time": "2023-03-18"
+  },
+  {
+    "region": "安徽省",
+    "year": 2022,
+    "indicator_name": "财政收入",
+    "indicator_value": 13087.09,
+    "unit": "亿元",
+    "source": "地方统计局",
+    "update_time": "2023-03-11"
+  },
+  {
+    "region": "江苏省",
+    "year": 2020,
+    "indicator_name": "进出口总额",
+    "indicator_value": 46858.46,
+    "unit": "亿美元",
+    "source": "国家统计局",
+    "update_time": "2021-03-16"
+  },
+  {
+    "region": "福建省",
+    "year": 2020,
+    "indicator_name": "人均可支配收入",
+    "indicator_value": 57589.44,
+    "unit": "元/人",
+    "source": "国家统计局",
+    "update_time": "2021-03-20"
+  },
+  {
+    "region": "安徽省",
+    "year": 2022,
+    "indicator_name": "进出口总额",
+    "indicator_value": 5808.55,
+    "unit": "亿美元",
+    "source": "财政部",
+    "update_time": "2023-03-23"
+  },
+  {
+    "region": "湖北省",
+    "year": 2024,
+    "indicator_name": "社会消费品零售总额",
+    "indicator_value": 60407.34,
+    "unit": "亿元",
+    "source": "国家统计局",
+    "update_time": "2025-03-24"
+  }
+]

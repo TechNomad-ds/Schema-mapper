@@ -1,0 +1,19 @@
+{
+  "table_id": "logistics_shipments_04",
+  "domain": "logistics",
+  "num_records": 108,
+  "fields": [
+    "shipment_id",
+    "sender",
+    "receiver",
+    "origin_city",
+    "destination_city",
+    "ship_date",
+    "delivery_date",
+    "weight_kg",
+    "status"
+  ],
+  "source": "synthetic",
+  "generation_method": "program_synthesis",
+  "language": "zh_cn"
+}

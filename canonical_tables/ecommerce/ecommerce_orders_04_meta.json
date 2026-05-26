@@ -1,0 +1,19 @@
+{
+  "table_id": "ecommerce_orders_04",
+  "domain": "ecommerce",
+  "num_records": 102,
+  "fields": [
+    "order_id",
+    "customer_name",
+    "customer_phone",
+    "order_date",
+    "item_name",
+    "quantity",
+    "amount",
+    "currency",
+    "status"
+  ],
+  "source": "synthetic",
+  "generation_method": "program_synthesis",
+  "language": "zh_cn"
+}

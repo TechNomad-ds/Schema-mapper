@@ -1,0 +1,53 @@
+source_perturbation:
+  format_variants:
+    description: "Convert between file formats"
+    formats:
+      - csv
+      - excel_single_sheet
+      - excel_multi_sheet
+      - json_object
+      - json_array
+      - jsonl
+
+  multi_source_split:
+    description: "Split canonical table into multiple source files"
+    probability: 0.15
+    strategies:
+      - type: "entity_split"
+        description: "Split by entity type (orders + customers)"
+        join_key_required: true
+      - type: "temporal_split"
+        description: "Split by time period"
+      - type: "attribute_split"
+        description: "Core fields in one file, details in another"
+
+  conflict_injection:
+    description: "Inject conflicting values across sources"
+    probability: 0.08
+    generates_reject: true
+    reason: "conflicting_high_risk_values"
+    strategies:
+      - type: "amount_mismatch"
+        description: "Different amounts in different sources"
+      - type: "date_mismatch"
+        description: "Different dates in different sources"
+      - type: "status_conflict"
+        description: "Contradictory status values"
+
+  semantic_drift:
+    description: "Same code means different things in different sources"
+    probability: 0.05
+    generates_abstain: true
+    reason: "ambiguous_enum_code"
+
+  row_noise:
+    description: "Row-level perturbation"
+    types:
+      - type: "duplicate_rows"
+        probability: 0.1
+        max_ratio: 0.05
+      - type: "empty_rows"
+        probability: 0.1
+      - type: "partial_rows"
+        probability: 0.05
+        description: "Rows with some fields missing"

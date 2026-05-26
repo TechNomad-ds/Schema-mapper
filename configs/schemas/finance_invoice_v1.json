@@ -1,0 +1,19 @@
+{
+  "schema_id": "finance_invoice_v1",
+  "domain": "finance",
+  "description": "Invoice/receipt export schema",
+  "version": "1.0",
+  "fields": [
+    {"name": "invoice_id", "type": "string", "required": true, "unique": true, "risk_level": "high"},
+    {"name": "invoice_date", "type": "date", "format": "YYYY-MM-DD", "required": true, "risk_level": "high"},
+    {"name": "seller", "type": "string", "required": true, "risk_level": "medium"},
+    {"name": "buyer", "type": "string", "required": true, "risk_level": "medium"},
+    {"name": "item_description", "type": "string", "required": false, "risk_level": "low"},
+    {"name": "subtotal", "type": "number", "required": true, "risk_level": "high", "constraints": {"minimum": 0}},
+    {"name": "tax_rate", "type": "number", "required": false, "risk_level": "high", "constraints": {"minimum": 0, "maximum": 1}},
+    {"name": "tax_amount", "type": "number", "required": false, "risk_level": "high", "constraints": {"minimum": 0}},
+    {"name": "total", "type": "number", "required": true, "risk_level": "high", "constraints": {"minimum": 0}},
+    {"name": "currency", "type": "enum", "enum": ["CNY", "USD", "EUR", "JPY"], "required": true, "risk_level": "high"},
+    {"name": "invoice_type", "type": "enum", "enum": ["normal", "special_vat", "electronic", "receipt"], "required": false, "risk_level": "medium"}
+  ]
+}

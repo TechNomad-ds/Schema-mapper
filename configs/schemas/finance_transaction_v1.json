@@ -1,0 +1,82 @@
+{
+  "schema_id": "finance_transaction_v1",
+  "domain": "finance",
+  "description": "Standard financial transaction export schema",
+  "version": "1.0",
+  "fields": [
+    {
+      "name": "transaction_id",
+      "type": "string",
+      "required": true,
+      "unique": true,
+      "risk_level": "high",
+      "description": "Unique transaction identifier"
+    },
+    {
+      "name": "transaction_date",
+      "type": "date",
+      "format": "YYYY-MM-DD",
+      "required": true,
+      "risk_level": "high",
+      "description": "Transaction date in ISO format"
+    },
+    {
+      "name": "payer",
+      "type": "string",
+      "required": false,
+      "risk_level": "medium",
+      "description": "Payer name or entity"
+    },
+    {
+      "name": "payee",
+      "type": "string",
+      "required": false,
+      "risk_level": "medium",
+      "description": "Payee name or entity"
+    },
+    {
+      "name": "amount",
+      "type": "number",
+      "required": true,
+      "risk_level": "high",
+      "description": "Transaction amount",
+      "constraints": {
+        "minimum": 0
+      }
+    },
+    {
+      "name": "currency",
+      "type": "enum",
+      "enum": ["CNY", "USD", "EUR", "JPY"],
+      "required": true,
+      "risk_level": "high",
+      "description": "Currency code"
+    },
+    {
+      "name": "tax_amount",
+      "type": "number",
+      "required": false,
+      "risk_level": "high",
+      "description": "Tax amount",
+      "constraints": {
+        "minimum": 0
+      }
+    },
+    {
+      "name": "category",
+      "type": "enum",
+      "enum": ["travel", "meal", "office", "salary", "refund", "other"],
+      "required": false,
+      "risk_level": "medium",
+      "description": "Transaction category"
+    },
+    {
+      "name": "payment_method",
+      "type": "enum",
+      "enum": ["cash", "card", "bank_transfer", "wechat", "alipay", "other"],
+      "required": false,
+      "risk_level": "medium",
+      "description": "Payment method used"
+    }
+  ]
+}

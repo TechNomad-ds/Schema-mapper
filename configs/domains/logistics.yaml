@@ -1,0 +1,65 @@
+domain: logistics
+description: "Logistics and supply chain shipment domain"
+schemas:
+  - logistics_shipment_v1
+
+data_sources:
+  - gittables
+  - gov
+  - nyc_open_data
+
+languages:
+  - zh_cn
+  - en
+
+typical_formats:
+  - csv
+  - excel
+  - json
+  - jsonl
+
+field_aliases:
+  shipment_id:
+    zh_cn: ["运单号", "快递单号", "物流编号", "运输编号", "货运号"]
+    zh_tw: ["運單號", "快遞單號", "物流編號"]
+    en: ["shipment_id", "tracking_no", "tracking_number", "waybill", "shipping_id"]
+  sender:
+    zh_cn: ["寄件人", "发货人", "发件方", "托运人"]
+    zh_tw: ["寄件人", "發貨人", "託運人"]
+    en: ["sender", "shipper", "from", "consignor"]
+  receiver:
+    zh_cn: ["收件人", "收货人", "收货方", "目的方"]
+    zh_tw: ["收件人", "收貨人", "收貨方"]
+    en: ["receiver", "recipient", "to", "consignee"]
+  origin_city:
+    zh_cn: ["始发城市", "发货城市", "起运地", "出发地", "寄出城市"]
+    zh_tw: ["始發城市", "發貨城市", "起運地"]
+    en: ["origin", "from_city", "origin_city", "ship_from", "departure"]
+  destination_city:
+    zh_cn: ["目的城市", "收货城市", "到达地", "目的地", "送达城市"]
+    zh_tw: ["目的城市", "收貨城市", "到達地"]
+    en: ["destination", "to_city", "dest_city", "ship_to", "arrival"]
+  ship_date:
+    zh_cn: ["发货日期", "寄出日期", "发运日期", "出货时间"]
+    zh_tw: ["發貨日期", "寄出日期", "出貨時間"]
+    en: ["ship_date", "shipping_date", "dispatch_date", "sent_date"]
+  delivery_date:
+    zh_cn: ["到达日期", "签收日期", "预计到达", "交付日期"]
+    zh_tw: ["到達日期", "簽收日期", "預計到達"]
+    en: ["delivery_date", "arrive_date", "eta", "received_date"]
+  weight_kg:
+    zh_cn: ["重量", "包裹重量", "货物重量", "毛重"]
+    zh_tw: ["重量", "包裹重量", "貨物重量"]
+    en: ["weight", "weight_kg", "gross_weight", "pkg_weight"]
+  status:
+    zh_cn: ["物流状态", "运输状态", "快递状态", "状态"]
+    zh_tw: ["物流狀態", "運輸狀態", "快遞狀態"]
+    en: ["status", "shipping_status", "delivery_status", "state"]
+
+enum_aliases:
+  status:
+    created: ["已创建", "已揽收", "待取件", "created", "picked_up"]
+    in_transit: ["运输中", "在途", "转运中", "in_transit", "shipping"]
+    delivered: ["已签收", "已送达", "已到达", "delivered", "received"]
+    returned: ["已退回", "退件", "拒收退回", "returned", "rejected"]
+    cancelled: ["已取消", "作废", "cancelled", "canceled", "void"]

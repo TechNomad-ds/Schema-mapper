@@ -1,0 +1,48 @@
+domain: gov_stats
+description: "Government statistical indicators domain"
+schemas:
+  - gov_indicator_v1
+
+data_sources:
+  - worldbank
+  - gov
+  - nyc_open_data
+
+languages:
+  - zh_cn
+  - en
+
+typical_formats:
+  - csv
+  - excel
+  - json
+
+field_aliases:
+  region:
+    zh_cn: ["地区", "区域", "省份", "城市", "地区名称", "行政区划"]
+    zh_tw: ["地區", "區域", "省份", "城市"]
+    en: ["region", "area", "province", "city", "country", "location", "geo"]
+  year:
+    zh_cn: ["年份", "统计年份", "年度", "时间"]
+    zh_tw: ["年份", "統計年份", "年度"]
+    en: ["year", "period", "fiscal_year", "fy"]
+  indicator_name:
+    zh_cn: ["指标名称", "指标", "统计指标", "项目名称"]
+    zh_tw: ["指標名稱", "指標", "統計指標"]
+    en: ["indicator", "metric", "indicator_name", "measure", "variable"]
+  indicator_value:
+    zh_cn: ["指标值", "数值", "统计值", "值"]
+    zh_tw: ["指標值", "數值", "統計值"]
+    en: ["value", "amount", "figure", "stat", "number"]
+  unit:
+    zh_cn: ["单位", "计量单位", "度量单位"]
+    zh_tw: ["單位", "計量單位"]
+    en: ["unit", "uom", "measure_unit", "units"]
+  source:
+    zh_cn: ["数据来源", "来源", "出处", "发布机构"]
+    zh_tw: ["資料來源", "來源", "出處"]
+    en: ["source", "data_source", "publisher", "agency"]
+  update_time:
+    zh_cn: ["更新时间", "发布日期", "更新日期", "统计日期"]
+    zh_tw: ["更新時間", "發布日期"]
+    en: ["update_time", "publish_date", "last_updated", "report_date"]

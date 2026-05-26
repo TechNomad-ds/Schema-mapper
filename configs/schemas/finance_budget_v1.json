@@ -1,0 +1,17 @@
+{
+  "schema_id": "finance_budget_v1",
+  "domain": "finance",
+  "description": "Budget/expense report schema",
+  "version": "1.0",
+  "fields": [
+    {"name": "budget_id", "type": "string", "required": true, "unique": true, "risk_level": "high"},
+    {"name": "department", "type": "string", "required": true, "risk_level": "medium"},
+    {"name": "fiscal_year", "type": "integer", "required": true, "risk_level": "medium", "constraints": {"minimum": 2000, "maximum": 2100}},
+    {"name": "quarter", "type": "enum", "enum": ["Q1", "Q2", "Q3", "Q4"], "required": false, "risk_level": "medium"},
+    {"name": "category", "type": "enum", "enum": ["personnel", "operations", "marketing", "research", "equipment", "other"], "required": true, "risk_level": "medium"},
+    {"name": "budgeted_amount", "type": "number", "required": true, "risk_level": "high", "constraints": {"minimum": 0}},
+    {"name": "actual_amount", "type": "number", "required": false, "risk_level": "high", "constraints": {"minimum": 0}},
+    {"name": "currency", "type": "enum", "enum": ["CNY", "USD", "EUR", "JPY"], "required": true, "risk_level": "high"},
+    {"name": "status", "type": "enum", "enum": ["draft", "approved", "in_progress", "completed", "over_budget"], "required": true, "risk_level": "medium"}
+  ]
+}

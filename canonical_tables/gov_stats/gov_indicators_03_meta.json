@@ -1,0 +1,17 @@
+{
+  "table_id": "gov_indicators_03",
+  "domain": "gov_stats",
+  "num_records": 133,
+  "fields": [
+    "region",
+    "year",
+    "indicator_name",
+    "indicator_value",
+    "unit",
+    "source",
+    "update_time"
+  ],
+  "source": "synthetic",
+  "generation_method": "program_synthesis",
+  "language": "zh_cn"
+}

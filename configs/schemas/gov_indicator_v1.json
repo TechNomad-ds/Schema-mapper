@@ -1,0 +1,62 @@
+{
+  "schema_id": "gov_indicator_v1",
+  "domain": "gov_stats",
+  "description": "Government statistical indicator export schema",
+  "version": "1.0",
+  "fields": [
+    {
+      "name": "region",
+      "type": "string",
+      "required": true,
+      "risk_level": "medium",
+      "description": "Geographic region name"
+    },
+    {
+      "name": "year",
+      "type": "integer",
+      "required": true,
+      "risk_level": "medium",
+      "description": "Statistical year",
+      "constraints": {
+        "minimum": 1900,
+        "maximum": 2100
+      }
+    },
+    {
+      "name": "indicator_name",
+      "type": "string",
+      "required": true,
+      "risk_level": "medium",
+      "description": "Name of the statistical indicator"
+    },
+    {
+      "name": "indicator_value",
+      "type": "number",
+      "required": true,
+      "risk_level": "high",
+      "description": "Numeric value of the indicator"
+    },
+    {
+      "name": "unit",
+      "type": "string",
+      "required": true,
+      "risk_level": "high",
+      "description": "Unit of measurement"
+    },
+    {
+      "name": "source",
+      "type": "string",
+      "required": false,
+      "risk_level": "low",
+      "description": "Data source attribution"
+    },
+    {
+      "name": "update_time",
+      "type": "date",
+      "format": "YYYY-MM-DD",
+      "required": false,
+      "risk_level": "low",
+      "description": "Last update time"
+    }
+  ]
+}

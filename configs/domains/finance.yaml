@@ -1,0 +1,72 @@
+domain: finance
+description: "Financial transaction and reimbursement domain"
+schemas:
+  - finance_transaction_v1
+
+data_sources:
+  - openml
+  - gov
+  - worldbank
+
+languages:
+  - zh_cn
+  - en
+
+typical_formats:
+  - csv
+  - excel
+  - json
+
+field_aliases:
+  transaction_id:
+    zh_cn: ["交易号", "交易编号", "流水号", "交易ID", "凭证号"]
+    zh_tw: ["交易編號", "流水號", "憑證號"]
+    en: ["txn_id", "transaction_id", "trans_id", "id", "ref_no", "reference"]
+  transaction_date:
+    zh_cn: ["交易日期", "日期", "交易时间", "记账日期", "发生日期"]
+    zh_tw: ["交易日期", "日期", "記帳日期"]
+    en: ["date", "txn_date", "transaction_date", "trans_date", "posting_date"]
+  payer:
+    zh_cn: ["付款方", "付款人", "支付方", "汇款人"]
+    zh_tw: ["付款方", "付款人", "匯款人"]
+    en: ["payer", "from", "sender", "remitter", "debtor"]
+  payee:
+    zh_cn: ["收款方", "收款人", "收款账户", "收款单位"]
+    zh_tw: ["收款方", "收款人", "收款帳戶"]
+    en: ["payee", "to", "receiver", "beneficiary", "creditor"]
+  amount:
+    zh_cn: ["金额", "交易金额", "发生额", "付款金额"]
+    zh_tw: ["金額", "交易金額", "付款金額"]
+    en: ["amount", "amt", "total", "sum", "value"]
+  currency:
+    zh_cn: ["币种", "货币", "币别"]
+    zh_tw: ["幣種", "貨幣", "幣別"]
+    en: ["currency", "ccy", "cur"]
+  tax_amount:
+    zh_cn: ["税额", "税金", "增值税", "税费"]
+    zh_tw: ["稅額", "稅金", "增值稅"]
+    en: ["tax", "tax_amount", "vat", "tax_amt"]
+  category:
+    zh_cn: ["类别", "分类", "费用类别", "科目", "用途"]
+    zh_tw: ["類別", "分類", "費用類別", "科目"]
+    en: ["category", "type", "expense_type", "purpose", "class"]
+  payment_method:
+    zh_cn: ["支付方式", "付款方式", "结算方式", "支付渠道"]
+    zh_tw: ["支付方式", "付款方式", "結算方式"]
+    en: ["payment_method", "pay_type", "method", "channel"]
+
+enum_aliases:
+  category:
+    travel: ["差旅", "出差", "交通", "travel", "trip"]
+    meal: ["餐饮", "用餐", "餐费", "meal", "food", "dining"]
+    office: ["办公", "办公用品", "行政", "office", "supplies"]
+    salary: ["工资", "薪资", "薪酬", "salary", "wage", "payroll"]
+    refund: ["退款", "返还", "退回", "refund", "return"]
+    other: ["其他", "杂项", "other", "misc"]
+  payment_method:
+    cash: ["现金", "cash"]
+    card: ["银行卡", "信用卡", "借记卡", "card", "credit_card", "debit_card"]
+    bank_transfer: ["银行转账", "转账", "汇款", "bank_transfer", "wire"]
+    wechat: ["微信", "微信支付", "wechat", "wechat_pay"]
+    alipay: ["支付宝", "alipay"]
+    other: ["其他", "other"]
